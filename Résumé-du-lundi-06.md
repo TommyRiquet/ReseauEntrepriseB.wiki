@@ -25,5 +25,11 @@ PS: À venir :
 
 ## Problemes rencontres
 
+## Choses à faire pour mardi
+- Plan d’adressage à revoir et les schémas
+- Faire un tableau kanban sur le tableau
+- Pas oubliez de remplir le clokify
+
+
 
 aucun ? ^^
