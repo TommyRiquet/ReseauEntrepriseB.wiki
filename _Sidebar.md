@@ -10,7 +10,7 @@
 
  * [[Rôles]]
  * [[Charte]]
- * [[Etapes a suivre]]
+ * [[Etapes à suivre]]
 
 # 2. Résumés quotidiens
 
