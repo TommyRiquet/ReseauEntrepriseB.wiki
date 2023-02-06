@@ -9,3 +9,9 @@ Dans la matinée nous avons rencontrés notre groupe avec lequel nous avons éta
 
 
 Par après, nous avons eu une introduction à ProxMox par Mr. Schaalwijk.
+
+
+
+PS: A venir normalement: - choix noms et logos + creation de la page wiki
+                         - page wiki avec la charte
+                         - responsable reseau et securite communique l infrastructure prevue au prof pour 16h puis discussion avec prof via teams a 16h30
