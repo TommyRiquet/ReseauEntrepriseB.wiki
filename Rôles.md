@@ -83,6 +83,8 @@ Responsable des notes durant la réunion. Il est responsable de noter l'ensemble
 
 ## Porte parole
 
+Représente le groupe et ses idées ....
+
 
 ## Chargé de communication
 
