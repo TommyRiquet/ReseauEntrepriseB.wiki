@@ -54,8 +54,8 @@ cette fonctionnalité permet à un formateur/administrateur d'ajouter un "livre"
 
 ### critère d'acceptation
 
-- une fois le bouton submit appuyer l'utilisateur est renvoyé à la page d'accueil et il peut bien consulter son oeuvre à partir de la bibliothèque.
-- une fois le bouton "ajout" à été sélectionné, j'ai bien accès à une page avec 2 champs, 1 pour le titre et un autre pour le texte ainsi qu'un bouton submit.
+- une fois le bouton submit appuyé l'utilisateur est renvoyé à la page d'accueil et il peut bien consulter son œuvre à partir de la bibliothèque.
+- une fois le bouton "ajout" a été sélectionné, j'ai bien accès à une page avec 2 champs, un pour le titre et un autre pour le texte ainsi qu'un bouton submit.
 
 ## 7) en tant qu'utilisateur j'aimerais pouvoir revenir sur la page d'accueil (bibliothèque) une fois ma consultation finie.
 
@@ -63,4 +63,4 @@ cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une pag
 
 ### critères d'acceptations
 
--une fois le bouton appuyer, je reviens bien sur la page d'accueil.
+-une fois le bouton appuyé, je reviens bien sur la page d'accueil.
