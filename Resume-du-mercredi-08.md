@@ -1,4 +1,4 @@
-# Rapport reunion du mercredi 08/02
+# Rapport du mercredi 08/02
 
 - Animateur : 
 - Scribe : 
