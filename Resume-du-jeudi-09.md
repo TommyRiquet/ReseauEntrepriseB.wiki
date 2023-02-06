@@ -3,6 +3,10 @@
 - Animateur : 
 - Scribe : 
 
-## Corps du rapport
+## Avancements / deroule de la journee
 
 Ecrire ici ^^
+
+## Problemes rencontres
+
+aucun ? ^^
