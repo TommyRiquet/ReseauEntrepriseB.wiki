@@ -1,1 +1,1 @@
-L'acces internet du projet est en cours de develloppement, il arrivera prochainement.
+L'accès internet du projet est en cours de développement, il arrivera prochainement.
