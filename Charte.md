@@ -1,1 +1,1 @@
-Charte a venir (en plein referendum la °0°)
+Charte 
