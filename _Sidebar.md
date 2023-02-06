@@ -3,6 +3,7 @@
 * [[Application]]
 * [[Gestionnaire de tâches]]
 * [[Gestionnaire de temps]]
+* [[Logo]]
 
 
 # 1. Organisation
