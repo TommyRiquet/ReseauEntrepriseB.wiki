@@ -1,1 +1,1 @@
-![logo](/ReseauEntrepriseB/tree/main/images)
+![logo](/ReseauEntrepriseB/images/logo.png)
