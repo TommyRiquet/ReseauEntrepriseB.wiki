@@ -9,21 +9,23 @@ La journée a débuté par une présentation du projet par Mme vroman puis une p
 
 Le rôle de tout un chacun a été défini et les bonnes mesures ainsi que les bons comportements à appliquer au sein du groupe ont été établis. (Vous pouvez retrouver ces derniers sur la page du wiki contenant la charte et les rôles).
 
-Par après, nous avons eu une introduction à ProxMox par Mr. Schalkwijk.
 
-Nous nous sommes par la suite mis d'accord sur le nom de l'équipe à savoir "BrainWash". Le logo est disponible dans la page "logo" du wiki.
-Nous avons également réalisé le schéma réseau.
+Les taches suivantes ont été realisées:
+* Mise en place du CLOKIFY, GITHUB 
+* Rédaction et validation de la charte
+* Une introduction a Proxmox avec Mr. Schalkwijk
+* Création du logo et choix du nom de l’entreprise 
+* Prise en main des serveurs physiques et installations de Proxmox sur ces derniers
+* Présentation et validation des schémas réseaux  
+
+## POINTS FORTS DE LA JOURNEE
+Pour un début, les objectifs de la journée ont plus ou moins été atteints et nous avons une équipe assez motivée dans laquelle tout le monde a l’air concerné.
 
 
 
-PS: À venir : 
-* choix noms et logos + création de la page wiki
-                         
-* page wiki avec la charte
-                         
-* responsable reseau et securite communique l infrastructure prevue au prof pour 16h puis discussion avec prof via teams a 16h30
 
 ## Problemes rencontres
+La prise en main des serveurs physiques n’a pas été évidente car c’était la première fois pour la  plupart d’entre nous. Néanmoins, nous avons pu démarrer grâce aux conseils d’un étudiant du groupe A.
 
 ## Choses à faire pour mardi
 - Plan d’adressage à revoir et les schémas
@@ -31,5 +33,3 @@ PS: À venir :
 - Pas oubliez de remplir le clokify
 
 
-
-aucun ? ^^
