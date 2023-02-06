@@ -12,16 +12,16 @@
  * [[Charte]]
  * [[Etapes a suivre]]
 
-# 2. Resume du jour
+# 2. Résumes quotidiens
 
- * [[Resume du lundi 06]]
- * [[Resume du mardi 07]]
- * [[Resume du mercredi 08]]
- * [[Resume du jeudi 09]]
- * [[Resume du vendredi 10]]
+ * [[Résumé du lundi 06]]
+ * [[Résumé du mardi 07]]
+ * [[Résumé du mercredi 08]]
+ * [[Résumé du jeudi 09]]
+ * [[Résumé du vendredi 10]]
 
 # 3. Schémas
- * [[RSchéma réseau]]
+ * [[Schéma réseau]]
 
 # 4. Site internet
  * [[US et fonctionnalités]]
