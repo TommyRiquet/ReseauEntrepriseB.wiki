@@ -4,7 +4,7 @@ Ces rôles servent à définir la ou les personnes responsables d'un aspect pré
 
 ## Responsable coordinateur de projet 
 
-**<u>Coordinatrice:</u>** Marina Quadu
+> **<u>Coordinatrice:</u>** Marina Quadu
 
 **<u>Assistant Coordinateur:</u>** Thomas Deceuninck 
 
@@ -12,53 +12,53 @@ Ces rôles servent à définir la ou les personnes responsables d'un aspect pré
 
 Supervise tous les aspects liés à la sécurité des systèmes et du réseau. Il gèrera entre autres le Firewall, le VPN, l'anti-virus, etc.
 
-**<u>Responsable Sécurité:</u>** Arnaud Meunier 
+> **<u>Responsable Sécurité:</u>** Arnaud Meunier 
 
 ## Responsable mail
 
 Mise en place et configuration de l'infrastructure mail (service de messagerie, trafic mail, relais SMTP, spam, etc.).
 
-**<u>Responsable Mail:</u>** Maxime Momin 
+> **<u>Responsable Mail:</u>** Maxime Momin 
 
 ## Responsable services accessibles depuis internet
 
 Gestion de l'accès à internet, mise en place et configuration du service DNS interne et externe.
 
-**<u>Responsable Internet:</u>** Firmin Moyen
+> **<u>Responsable Internet:</u>** Firmin Moyen
 
 ## Responsable ressources informatiques
 
 Responsable de l'installation et la configuration des serveurs (? -> tous ? LDAP, file sharing, ... ?)
 
-**<u>Responsable Ressource Informatique:</u>** Louis Lombaert
+> **<u>Responsable Ressource Informatique:</u>** Louis Lombaert
 
 ## Responsable des rapports
 
-**<u>Responsable Rapport:</u>** Alexandre Doneux 
+> **<u>Responsable Rapport:</u>** Alexandre Doneux 
 
 ## Gestionnaire du temps
 
-**<u>Gestionnaire de temps:</u>** Keurvels Kevin 
+> **<u>Gestionnaire de temps:</u>** Keurvels Kevin 
 
 ## Responsable de la bonne collaboration entre les équipes
 
-**<u>Responsable Collaboration:</u>** Sebastien botty
+> **<u>Responsable Collaboration:</u>** Sebastien botty
 
 ## Responsable timesheet
 
-**<u>Responsable TimeSheet:</u>** Tommy Riquet
+> **<u>Responsable TimeSheet:</u>** Tommy Riquet
 
 ## Responsable état des lieux
 
-**<u>Responsable état des lieux:</u>** Brice Ronald 
+> **<u>Responsable état des lieux:</u>** Brice Ronald 
 
 ## Responsable photos
 
-**<u>Responsable Photo:</u>** Pauline Vanderhulst 
+> **<u>Responsable Photo:</u>** Pauline Vanderhulst 
 
 ## Responsable Github
 
-**<u>Responsable Github:</u>** Tommy Riquet
+> **<u>Responsable Github:</u>** Tommy Riquet
 
 
 # Rôles lors des réunions (internes et avec d'autres équipes)
