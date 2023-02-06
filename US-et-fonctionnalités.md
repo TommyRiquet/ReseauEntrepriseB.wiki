@@ -52,6 +52,11 @@ Fonctionnalité qui consiste en une page contenant tous les documents créé par
 
 cette fonctionnalité permet à un formateur/administrateur d'ajouter un "livre" à une bibliothèque (sur la page bibliothèque). une fois l'outil de création ouvert il pourra ajouter un titre, et écrire le contenu avant de le valider via un bouton submit.
 
+### critère d'acceptation
+
+- une fois le bouton submit appuyer l'utilisateur est renvoyé à la page d'accueil et il peut bien consulter son oeuvre à partir de la bibliothèque.
+- une fois le bouton "ajout" à été sélectionné, j'ai bien accès à une page avec 2 champs, 1 pour le titre et un autre pour le texte ainsi qu'un bouton submit.
+
 ## 7) en tant qu'utilisateur j'aimerais pouvoir revenir sur la page d'accueil (bibliothèque) une fois ma consultation finie.
 
 cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une page de formation afin de finir la consultation.
