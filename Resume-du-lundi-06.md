@@ -10,6 +10,8 @@ Dans la matinée nous avons rencontrés notre groupe avec lequel nous avons éta
 
 Par après, nous avons eu une introduction à ProxMox par Mr. Schaalwijk.
 
+Nous nous sommes par la suite mis d'accord sur le nom de l'equipe à savoir "Format B". Le logo est disponible dans la page "logo" du wiki.
+
 
 
 PS: A venir normalement: 
