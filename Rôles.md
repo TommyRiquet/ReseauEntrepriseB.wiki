@@ -1,0 +1,14 @@
+Liste des rôles : 
+- Coordinatrice : @Marina Quadu
+- Assistant Coordinateur : @Thomas Deceuninck 
+- Responsable Mail : @Maxime Momin 
+- Responsable Sécurité : @Arnaud Meunier 
+- Responsable Rapport : @Alexandre Doneux 
+- Responsable Internet : @Firmin Moyen @Mathieu Leclerq  @Pauline Vanderhulst 
+- Responsable Ressource Informatique : @Louis Lombaert @Quentin Roeland @Brice Ronald 
+- Gestionnaire de temps : @Keurvels Kevin 
+- Responsable Collaboration : @Sebastien botty 
+- Responsable TimeSheet : @Tommy Riquet
+- Responsable état des lieux : @Brice Ronald 
+- Responsable Photo : @Pauline Vanderhulst 
+- Responsable Github : @Tommy Riquet
