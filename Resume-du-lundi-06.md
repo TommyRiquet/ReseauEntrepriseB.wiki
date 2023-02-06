@@ -9,11 +9,10 @@ La journée a débuté par une présentation du projet par Mme vroman puis une p
 
 Le rôle de tout à chacun a été défini et les bonnes mesures ainsi que les bons comportements a appliquer au sein du groupe ont été établis. (vous pourrez retrouver ces derniers sur la page du wiki contenant la charte et les rôles).
 
-
-
 Par après, nous avons eu une introduction à ProxMox par Mr. Schaalwijk.
 
-Nous nous sommes par la suite mis d'accord sur le nom de l'equipe à savoir "Format B". Le logo est disponible dans la page "logo" du wiki.
+Nous nous sommes par la suite mis d'accord sur le nom de l'équipe à savoir "Format B". Le logo est disponible dans la page "logo" du wiki.
+Nous avons également réalisé le schéma réseau 
 
 
 
