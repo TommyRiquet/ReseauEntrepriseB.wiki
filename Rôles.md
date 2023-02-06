@@ -100,20 +100,23 @@ Représente le groupe et ses idées ....
 - Responsable Mail : Maxime Momin 
 - Responsable Sécurité : Arnaud Meunier 
 - Responsable Rapport : Alexandre Doneux 
-- Responsable Internet : Firmin Moyen Mathieu Leclerq, Pauline Vanderhulst 
-- Responsable Ressource Informatique : Louis Lombaert, Quentin Roeland, Brice Ronald 
+- Responsable Internet : Firmin Moyen
+    - Assistants : Mathieu Leclerq, Pauline Vanderhulst 
+- Responsable Ressource Informatique : Louis Lombaert
+    - Assistants : Quentin Roeland, Brice Ronald 
 - Gestionnaire de temps : Keurvels Kevin 
 - Responsable Collaboration : Sebastien botty 
 - Responsable TimeSheet : Tommy Riquet
 - Responsable état des lieux : Brice Ronald 
 - Responsable Photo : Pauline Vanderhulst 
-- Responsable Github : Tommy Riquet, Delannoit Gregoire
+- Responsable Github : Tommy Riquet
+    - Assistant : Delannoit Gregoire
 
 
 ## Liste des rôles de Réunion :
-- Animateur : Change à chaque réunion (se referer a la page de la reunion voulue)
+- Animateur : Change à chaque réunion (se référer à la page de la réunion voulue)
 - Gestionnaire de temps : Keurvels Kevin 
-- Scribe : Change à chaque réunion (se referer a la page de la reunion voulue)
+- Scribe : Change à chaque réunion (se référer à la page de la réunion voulue)
 - Secrétaire : Marina Quadu, Alexandre Doneux 
 - Porte Parole : Alexandre Doneux, Marina Quadu 
 - Chargé de Communication : Sebastien botty 
