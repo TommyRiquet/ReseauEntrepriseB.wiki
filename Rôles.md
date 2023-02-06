@@ -11,7 +11,7 @@ Liste des rôles :
 - Responsable TimeSheet : Tommy Riquet
 - Responsable état des lieux : Brice Ronald 
 - Responsable Photo : Pauline Vanderhulst 
-- Responsable Github : Tommy Riquet
+- Responsable Github : Tommy Riquet, Delannoit Gregoire
 
 
 Liste des rôles de Réunion :
