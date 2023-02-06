@@ -1,4 +1,4 @@
-# Rapport reunion du lundi 06/02
+# Rapport du vendredi 10/02
 
 - Animateur : 
 - Scribe : 
