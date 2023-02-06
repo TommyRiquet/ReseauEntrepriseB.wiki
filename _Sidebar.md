@@ -11,7 +11,7 @@
  * [[Charte]]
  * [[Etapes a suivre]]
 
-# 2. Rapport de réunions
+# 2. Resume du jour/Etat des lieux
 
  * [[Reunion du lundi 06]]
  * [[Reunion du mardi 07]]
