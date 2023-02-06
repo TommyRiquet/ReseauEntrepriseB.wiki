@@ -12,7 +12,7 @@
  * [[Charte]]
  * [[Etapes a suivre]]
 
-# 2. Résumes quotidiens
+# 2. Résumés quotidiens
 
  * [[Résumé du lundi 06]]
  * [[Résumé du mardi 07]]
