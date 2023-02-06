@@ -20,8 +20,11 @@
  * [[Résumé du jeudi 09]]
  * [[Résumé du vendredi 10]]
 
-# 3. Schémas
+# 3. Réunions diverses
+ * [[Présentation topologie réseau 6/02/2023]]
+
+# 4. Schémas
  * [[Schéma réseau]]
 
-# 4. Site internet
+# 5. Site internet
  * [[US et fonctionnalités]]
