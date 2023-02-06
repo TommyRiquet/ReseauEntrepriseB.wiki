@@ -65,15 +65,21 @@ Responsable de l'installation et la configuration des serveurs (? -> tous ? LDAP
 
 ## Animateur
 
+Gère la parole au sein d'une réunion en faisant attention à ce que tout le monde participe et que chacun soit écouté quand il parle. Il gère également les sujets traités et fait en sorte que la discussion ne s'éloigne pas trop de ceux-ci. En cas baisse de motivation il aura pour devoir de relancer la discussion.
 
 ## Gestionnaire de temps
+
+Veille à la bonne répartition du temps au cours de la réunion. Il faut assigner à chaque élément de discussion un temps approprié en fonction du temps disponible. La personne responsable de la gestion du temps aura comme responsabilité de prévenir l'équipe si on risque de manquer de temps et indiquer qu'il faut accélérer le tempo.
 
 
 ## Scribe
 
+Aura comme rôle de noter des idées et/ou schémas sur un support visuel (tableau, projection, etc.) pour aider à la bonne compréhension et aider à suivre les différentes idées abordées au fil de la réunion.
+
 
 ## Secrétaire
 
+Responsable des notes durant la réunion. Il est responsable de noter l'ensemble des remarques, idées et informations intéressantes survenant dans la réunion pour en garder une trace. Il aura comme devoir de renseigner ses notes dans le wiki de manière propre et lisible. Il renseignera à chaque membre de la réunion où trouver les notes.
 
 ## Porte parole
 
