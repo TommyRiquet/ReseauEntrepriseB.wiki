@@ -11,10 +11,10 @@
  * [[Charte]]
  * [[Etapes a suivre]]
 
-# 2. Resume du jour/Etat des lieux
+# 2. Resume du jour
 
- * [[Reunion du lundi 06]]
- * [[Reunion du mardi 07]]
- * [[Reunion du mercredi 08]]
- * [[Reunion du jeudi 09]]
- * [[Reunion du vendredi 10]]
+ * [[Resume du lundi 06]]
+ * [[Resume du mardi 07]]
+ * [[Resume du mercredi 08]]
+ * [[Resume du jeudi 09]]
+ * [[Resume du vendredi 10]]
