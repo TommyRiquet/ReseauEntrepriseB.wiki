@@ -1,6 +1,6 @@
 ## Etapes à suivre:
 
-1.	La virtualisation choisie est Proxmox
+1. [] La virtualisation choisie est Proxmox
 2.	Réfléchir aux différents services et serveurs à mettre en place
 3.	Définir et décider la topologie du réseau comme si c’était un réseau classique
 4.	Adapter la topologie à la situation (deux serveurs physiques)
