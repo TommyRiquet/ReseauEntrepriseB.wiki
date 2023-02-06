@@ -7,10 +7,9 @@
 
 # 1. Organisation
 
- * [[Présentation des besoins]]
  * [[Rôles]]
  * [[Charte]]
- * [[Schéma réseau]]
+ * [[Etapes a suivre]]
 
 # 2. Rapport de réunions
 
