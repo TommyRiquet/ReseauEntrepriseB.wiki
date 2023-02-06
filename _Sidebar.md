@@ -9,7 +9,7 @@
 
  * [[Présentation des besoins]]
  * [[Rôles]]
- * [[Outils]]
+ * [[Charte]]
  * [[Schéma réseau]]
 
 # 2. Rapport de réunions
