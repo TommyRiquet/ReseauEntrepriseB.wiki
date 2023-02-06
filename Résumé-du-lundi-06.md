@@ -27,9 +27,9 @@ Pour un début, les objectifs de la journée ont plus ou moins été atteints et
 ## Problèmes rencontrés
 La prise en main des serveurs physiques n’a pas été évidente car c’était la première fois pour nous tous. Néanmoins, nous avons pu démarrer grâce aux conseils d’un étudiant du groupe A.
 
-## Choses à faire pour mardi
+## Choses à faire pour mardi 07-02
 - Plan d’adressage à revoir et les schémas
 - Faire un tableau kanban sur le tableau
-- Pas oubliez de remplir le clockify
+- Pas oublier de remplir le clockify
 
 
