@@ -1,5 +1,4 @@
-Nous nous organisons grâce au site Trello. Vous pourrez retrouver la manière dont on a séparé notre travail en différents tickets ainsi que la personne responsable de cet tâche via le lien ci-dessous.
+Nous utilisons Github Project pour la gestion des tickets.
 
-Lien a ajouter -_-
 
-[Trello]()
+[Github Project](https://github.com/TommyRiquet/ReseauEntrepriseB/projects?query=is%3Aopen)
