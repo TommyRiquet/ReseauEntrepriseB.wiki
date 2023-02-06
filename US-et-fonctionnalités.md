@@ -60,3 +60,7 @@ cette fonctionnalité permet à un formateur/administrateur d'ajouter un "livre"
 ## 7) en tant qu'utilisateur j'aimerais pouvoir revenir sur la page d'accueil (bibliothèque) une fois ma consultation finie.
 
 cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une page de formation afin de finir la consultation.
+
+### critères d'acceptations
+
+-une fois le bouton appuyer, je reviens bien sur la page d'accueil.
