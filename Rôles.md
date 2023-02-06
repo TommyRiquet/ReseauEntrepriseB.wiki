@@ -1,4 +1,4 @@
-Liste des rôles : 
+## Liste des rôles : 
 - Coordinatrice : Marina Quadu
 - Assistant Coordinateur : Thomas Deceuninck 
 - Responsable Mail : Maxime Momin 
@@ -14,7 +14,7 @@ Liste des rôles :
 - Responsable Github : Tommy Riquet, Delannoit Gregoire
 
 
-Liste des rôles de Réunion :
+### Liste des rôles de Réunion :
 - Animateur : Change à chaque réunion (se referer a la page de la reunion voulue)
 - Gestionnaire de temps : Keurvels Kevin 
 - Scribe : Change à chaque réunion (se referer a la page de la reunion voulue)
