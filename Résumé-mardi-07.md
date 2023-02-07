@@ -14,4 +14,14 @@ Au terme de cette réunion; les différentes équipes se sont lancées dans leur
 
 ## Problemes rencontres
 
+## Chose à faire pour mercredi 08/02
+- Config proxmox
+- Shema physique avec port, adressage, noms,..
+- Finir backend du site
+- Créer dockeur, firewall et vm
+- Faire les vlans du switch
+- Sécurité web
+
+
+
 aucun ? ^^
