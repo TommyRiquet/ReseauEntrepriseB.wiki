@@ -1,7 +1,8 @@
 # Rapport du lundi 06/02
 
-- Animateur : 
-- Scribe : 
+- Animateur : /
+- Scribe : /
+- Sécretaire : Gregoire
 
 ## Avancements / Déroulement de la journée
 
