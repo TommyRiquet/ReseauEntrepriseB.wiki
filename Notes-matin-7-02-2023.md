@@ -32,7 +32,8 @@ Qui s'en occupe :
 - Arnaud
 - Mathieu
 - Brice
-- Roeland ...
+- Quentin
+- Firmin
 
 * Cablage : 
 - Pauline
