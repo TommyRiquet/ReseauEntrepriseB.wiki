@@ -12,7 +12,7 @@
  * [[Charte]]
  * [[Etapes à suivre]]
 
-# 2. Réunions du matin
+# 2. Résumés journaliers
 
  * [[Résumé lundi 06]]
  * [[Résumé mardi 07]]
