@@ -21,6 +21,8 @@ Au terme de cette réunion; les différentes équipes se sont lancées dans leur
 - Créer dockeur, firewall et vm
 - Faire les vlans du switch
 - Sécurité web
+- Documentation, rapport
+
 
 
 
