@@ -5,7 +5,7 @@
 
 ## Avancements / deroule de la journee
 
-Ecrire ici ^^
+
 
 ## Problemes rencontres
 
