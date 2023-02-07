@@ -14,11 +14,11 @@
 
 # 2. Résumés quotidiens
 
- * [[Résumé du lundi 06]]
- * [[Résumé du mardi 07]]
- * [[Résumé du mercredi 08]]
- * [[Résumé du jeudi 09]]
- * [[Résumé du vendredi 10]]
+ * [[Réunion du matin lundi 06]]
+ * [[Réunion du matin mardi 07]]
+ * [[Réunion du matin mercredi 08]]
+ * [[Réunion du matin jeudi 09]]
+ * [[Réunion du matin vendredi 10]]
 
 # 3. Réunions diverses
  * [[Présentation topologie réseau 6/02/2023]]
