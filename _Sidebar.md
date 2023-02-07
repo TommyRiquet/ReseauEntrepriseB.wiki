@@ -14,26 +14,19 @@
 
 # 2. Réunions du matin
 
- * [[Réunion du matin lundi 06]]
- * [[Réunion du matin mardi 07]]
- * [[Réunion du matin mercredi 08]]
- * [[Réunion du matin jeudi 09]]
- * [[Réunion du matin vendredi 10]]
+ * [[Résumé lundi 06]]
+ * [[Résumé mardi 07]]
+ * [[Résumé mercredi 08]]
+ * [[Résumé jeudi 09]]
+ * [[Résumé vendredi 10]]
 
 
-# 3. Réunions du soir
 
- * [[Réunion du soir lundi 06]]
- * [[Réunion du soir mardi 07]]
- * [[Réunion du soir mercredi 08]]
- * [[Réunion du soir jeudi 09]]
- * [[Réunion du soir vendredi 10]]
-
-# 4. Réunions diverses
+# 3. Réunions diverses
  * [[Présentation topologie réseau 6/02/2023]]
 
-# 5. Schémas
+# 4. Schémas
  * [[Schéma réseau]]
 
-# 6. Site internet
+# 5. Site internet
  * [[US et fonctionnalités]]
