@@ -1,6 +1,6 @@
 # 1. Projet
 ## Présentation
-* [[Projet]]
+* [[Description]]
 * [[Logo]]
 
 ## Liens/Outils
