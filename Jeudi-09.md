@@ -3,10 +3,10 @@
 - Animateur : 
 - Scribe : 
 
-## Avancements / deroule de la journee
+## Avancements / déroulement de la journee
 
 Ecrire ici ^^
 
-## Problemes rencontres
+## Problèmes rencontrés
 
 aucun ? ^^
