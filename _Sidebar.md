@@ -1,18 +1,21 @@
-# 0. Liens/Outils
+# 1. Projet
+## Présentation
+
+* [[Logo]]
+
+## Liens/Outils
 
 * [[Application]]
 * [[Gestionnaire de tâches]]
 * [[Gestionnaire de temps]]
-* [[Logo]]
 
-
-# 1. Organisation
+# 2. Organisation
 
  * [[Rôles]]
  * [[Charte]]
  * [[Etapes à suivre]]
 
-# 2. Résumés journaliers
+# 3. Résumés journaliers
 
  * [[Résumé lundi 06]]
  * [[Résumé mardi 07]]
@@ -21,17 +24,17 @@
  * [[Résumé vendredi 10]]
 
 
-# 3. Réunions diverses
+# 4. Réunions diverses
  * [[Présentation topologie réseau 6/02/2023]]
  * [[Notes matin 7/02/2023]]
  * [[Notes matin 8/02/2023]]
 
-# 4. Schémas
+# 5. Schémas
  * [[Schéma réseau]]
  * [[Schémas DB]]
 
-# 5. Site internet
+# 6. Site internet
  * [[US et fonctionnalités]]
 
-# 6. Infrastructure
+# 7. Infrastructure
  * [[LinkSys]]
