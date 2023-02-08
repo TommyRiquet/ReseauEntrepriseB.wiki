@@ -1,7 +1,10 @@
 # Rapport du mercredi 08/02
-
+### Matin
 - Animateur : Louis
-- Scribe : sebastien
+- Scribe : Sébastien
+### Soir
+- Animateur : Arnaud
+- Scribe : Thomas
 
 ## Avancements / Déroulement de la journée
 Comme d'habitude, la journée a débuté par une réunion entre les différents membres du groupe et une répartition des tâches à effectuer.
