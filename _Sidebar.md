@@ -32,3 +32,6 @@
 
 # 5. Site internet
  * [[US et fonctionnalités]]
+
+# 6. Infrastructure
+ * [[LinkSys]]
