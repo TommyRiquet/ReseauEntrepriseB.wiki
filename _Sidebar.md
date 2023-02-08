@@ -1,9 +1,9 @@
 # 1. Projet
-## Présentation
+### Présentation
 * [[Description]]
 * [[Logo]]
 
-## Liens/Outils
+### Liens/Outils
 
 * [[Application]]
 * [[Gestionnaire de tâches]]
