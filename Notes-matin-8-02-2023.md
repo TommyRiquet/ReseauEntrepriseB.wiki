@@ -4,7 +4,7 @@ Notes de réunion 8/02/2023
 Réunion matin 8/02/2023 :
 =========================
 
-Animatrice : Louis Lombaert
+Animateur : Louis Lombaert
 Scribe : Sebastien Botty
 Secrétaire :  Alexandre Doneux
 
@@ -21,8 +21,6 @@ Ajd :
 - Switch refaites les VLANs -> Matthieu, Firmin, Quentin
 - Sécu web -> Arnaud, Marina
 - Structure wiki -> Alexandre
-
-
 
 
 ```
