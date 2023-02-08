@@ -4,8 +4,8 @@
 - Animateur : Marina
 - Scribe : Maxime
 ### Soir
-- Animateur : Firmin?
-- Scribe : Kevin
+- Animateur : Kevin
+- Scribe : Alexandre
 
 ## Avancements / Déroulement de la journée
 La journée a débuté par la réunion du matin afin de prioriser les tâches à réaliser et de les répartir entre les différentes sous-équipes.
