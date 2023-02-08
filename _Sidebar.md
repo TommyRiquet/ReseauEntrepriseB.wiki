@@ -39,11 +39,21 @@
  * [[Serveurs]]
  * [[Linksys]]
 
-# 7. Configurations VMs et containers
+# 7. Configurations Proxmox, VMs et containers
  * [[Proxmox]]
  * [[VM zones]]
  * [[VM firewalls]]
  * [[Containers]]
+
+# 8. Configuration services
+ * [[Web]]
+ * [[]]
+ * [[]]
+ * [[]]
+ * [[]]
+ * [[]]
+ * [[]]
+ * [[]]
 
 # 8. Site internet
  * [[US et fonctionnalités]]
