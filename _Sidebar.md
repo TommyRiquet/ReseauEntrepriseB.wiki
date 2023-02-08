@@ -47,16 +47,12 @@
 
 # 8. Configuration services
  * [[Web]]
- * [[]]
- * [[]]
- * [[]]
- * [[]]
- * [[]]
- * [[]]
- * [[]]
+ * [[DB]]
+ * [[DNS]]
+ * [[Mail]]
+ * [[AD]]
+ * [[Reverse Proxy]]
+ * [[SNMP]]
+ * [[SMTP]]
 
-# 8. Site internet
- * [[US et fonctionnalités]]
-
-# 7. Infrastructure
  * [[PfSense]]
