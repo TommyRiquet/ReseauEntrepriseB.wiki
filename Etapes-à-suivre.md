@@ -2,8 +2,8 @@
 
 1. [x] La virtualisation choisie est Proxmox
 2. [x] Réfléchir aux différents services et serveurs à mettre en place
-3. [ ] Définir et décider la topologie du réseau comme si c’était un réseau classique
-4. [ ] Adapter la topologie à la situation (deux serveurs physiques)
+3. [x] Définir et décider la topologie du réseau comme si c’était un réseau classique
+4. [x] Adapter la topologie à la situation (deux serveurs physiques)
 5. [ ] Mettre en place un firewall en frontend et vérifier l’accès Internet
 6. [ ] Mettre en place les accès distants
 7. [ ] Mettre en place la connectivité interne de base (ex. AD-LDAP, DNS interne…)
