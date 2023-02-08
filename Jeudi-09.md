@@ -1,9 +1,13 @@
 # Rapport du jeudi 09/02
 
+### Matin
+- Animateur : 
+- Scribe : 
+### Soir
 - Animateur : 
 - Scribe : 
 
-## Avancements / déroulement de la journee
+## Avancements / Déroulement de la journée
 
 Ecrire ici ^^
 
