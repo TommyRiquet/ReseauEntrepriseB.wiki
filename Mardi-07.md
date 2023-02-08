@@ -19,23 +19,23 @@ La journée a débuté par la réunion du matin afin de prioriser les tâches à
 
 ### Répartition des tâches
 
-* Adressage :
-- Arnaud
-- Mathieu
-- Brice
-- Quentin
-- Firmin
+- Adressage :
+   - Arnaud
+   - Mathieu
+   - Brice
+   - Quentin
+   - Firmin
 
-* Câblage : 
-- Pauline
-- Alexandre
-- Kevin
+- Câblage : 
+   - Pauline
+   - Alexandre
+   - Kevin
 
-* Choix technologies web : 
-- Tommy 
-- Louis
-- Thomas
-- Gregoire
+- Choix technologies web : 
+   - Tommy 
+   - Louis
+   - Thomas
+   - Gregoire
 
 - Marina : Rôle volant
 
