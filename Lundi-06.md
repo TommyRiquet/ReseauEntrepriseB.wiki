@@ -2,13 +2,13 @@
 
 - Animateur : /
 - Scribe : /
-- Sécretaire : Gregoire
+- Secrétaire : Alexandre
 
 ## Avancements / Déroulement de la journée
 
 La journée a débuté par une présentation du projet par Mme vroman puis une première rencontre entre les différents membres du groupe.
 
-Le rôle de tout un chacun a été défini et les bonnes mesures ainsi que les bons comportements à appliquer au sein du groupe ont été établis. (Vous pouvez retrouver ces derniers sur la page du wiki contenant la charte et les rôles).
+Le rôle de tout un chacun a été défini et les bonnes mesures ainsi que les bons comportements à appliquer au sein du groupe ont été établis. Vous pouvez retrouver ces derniers sur la page du wiki contenant la charte et les rôles).
 
 
 Les tâches suivantes ont été réalisées:
