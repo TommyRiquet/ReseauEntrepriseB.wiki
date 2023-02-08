@@ -17,6 +17,28 @@ La journée a débuté par la réunion du matin afin de prioriser les tâches à
 - Recherche et choix de virtualisation ou conteneurisation des services et définir l'utilisation d'Apache ou Nginx.
 - Câblage physique des équipements (ROUTEUR, SERVEURS, ACCESS POINT)-> Sertir des connecteurs RJ45 sur les câbles ethernet
 
+### Répartition des tâches
+
+* Adressage :
+- Arnaud
+- Mathieu
+- Brice
+- Quentin
+- Firmin
+
+* Câblage : 
+- Pauline
+- Alexandre
+- Kevin
+
+* Choix technologies web : 
+- Tommy 
+- Louis
+- Thomas
+- Gregoire
+
+- Marina : Rôle volant
+
 ### Problèmes rencontrés
 Au niveau physique, quelques câbles défectueux nous ont fait perdre du temps.  
 La configuration physique de l'infrastructure sur base du schéma logique a été compliquée à mettre en oeuvre car on avait du mal à visualiser l'ensemble.     De plus, on n'arrivait pas à connecter le matériel aux terminaux dû à un câble capricieux. Ensuite, le pc ne reconnaissait pas le câble.   
