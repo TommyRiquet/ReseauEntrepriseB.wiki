@@ -1,15 +1,19 @@
 # Rapport du mardi 07/02
 
-- Animateur : Marina Quadu
-- Scribe : Maxime Momin
+### Matin
+- Animateur : Marina
+- Scribe : Maxime
+### Soir
+- Animateur : Firmin?
+- Scribe : Kevin
 
 ## Avancements / déroulement de la journée
 La journée a débuté par la réunion du matin afin de prioriser les tâches à réaliser et de les répartir entre les différentes sous-équipes.
 
 Au terme de cette réunion, les différentes équipes se sont lancées dans leurs tâches respectives. Ainsi les tâches suivantes ont été réalisées :
-* finalisation et validation des schémas physique et logique de l'infrastructure réseau.
-* set up frontend + backend du site web
-* câblage physique des équipements (ROUTEUR, SERVEURS, ACCESS POINT) 
+* Finalisation et validation des schémas physique et logique de l'infrastructure réseau.
+* Set up frontend + backend du site web
+* Câblage physique des équipements (ROUTEUR, SERVEURS, ACCESS POINT) 
 
 
 ## Problèmes rencontrés
