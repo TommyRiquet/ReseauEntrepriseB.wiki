@@ -33,9 +33,20 @@
  * [[Schéma réseau]]
  * [[Schémas DB]]
 
-# 6. Site internet
+# 6. Configurations réseau
+ * [[Routeur]]
+ * [[Switches]]
+ * [[Serveurs]]
+ * [[Linksys]]
+
+# 7. Configurations VMs et containers
+ * [[Proxmox]]
+ * [[VM zones]]
+ * [[VM firewalls]]
+ * [[Containers]]
+
+# 8. Site internet
  * [[US et fonctionnalités]]
 
 # 7. Infrastructure
- * [[LinkSys]]
  * [[PfSense]]
