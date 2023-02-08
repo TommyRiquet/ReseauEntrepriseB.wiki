@@ -17,8 +17,8 @@ Au terme de cette réunion, les différentes équipes se sont lancées dans leur
 
 
 ## Problèmes rencontrés
-Au niveau physique, quelques câbles défectueux nous ont fait perdre du temps.
-La configuration physique de l'infrastructure sur base du schéma logique a été compliquée à mettre en oeuvre car on avait du mal à visualiser l'ensemble. De plus, on n'arrivait pas à connecter aux terminaux du matériel dû au câble capricieux + pc ne reconnaissait pas le câble.
+Au niveau physique, quelques câbles défectueux nous ont fait perdre du temps.  
+La configuration physique de l'infrastructure sur base du schéma logique a été compliquée à mettre en oeuvre car on avait du mal à visualiser l'ensemble.   De plus, on n'arrivait pas à connecter aux terminaux du matériel dû à un câble capricieux + pc ne reconnaissait pas le câble.  
 La configuration Wifi a été plus compliquée que prévu dû une fois de plus à un câble défectueux.
 
 ## Choses à faire pour mercredi 08/02
