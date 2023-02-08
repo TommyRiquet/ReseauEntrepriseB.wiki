@@ -46,11 +46,11 @@
  * [[Containers]]
 
 # 8. Configuration services
- * [[Web]]
+ * [[Web/External Web]]
  * [[DB]]
  * [[DNS]]
- * [[Mail]]
- * [[AD]]
+ * [[Mail/relais SMTP]]
+ * [[AD/DHCP]]
  * [[Reverse Proxy]]
  * [[SNMP]]
  * [[SMTP]]
