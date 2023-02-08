@@ -18,7 +18,7 @@ Fonctionnalité similaire à la fonctionnalité 1, il faudra en plus préciser v
 - [ ] Une fois que l'administrateur a validé l'inscription, l'utilisateur est redirigé vers la page d'accueil.
 
 
-## 3) en tant qu'administrateur j'aimerais valider un compte formateur.
+## 3) En tant qu'administrateur j'aimerais valider un compte formateur.
 
 Fonctionnalité qui permet à l'administrateur de valider l'inscription d'un formateur (lorsqu'un utilisateur s'inscrit en cochant la checkbox "formateur"). Il aura accès à une page "formateur en demande" avec le nom et le mail ainsi qu'un bouton de validation.
 
