@@ -3,21 +3,16 @@
 - Animateur : Louis
 - Scribe : sebastien
 
-## Avancements / deroule de la journee
-comme d'habitude, la journée a débuté par une réunion entre les différents membres du groupe et une répartition des taches à effectuer entre les differents membres
+## Avancements / Déroulement de la journée
+Comme d'habitude, la journée a débuté par une réunion entre les différents membres du groupe et une répartition des tâches à effectuer.
 
-## Problemes rencontres
-
-## Chose à faire pour jeudi 09/02
-- Refaire firewall
-- Donner accès proxmox internet dans la classe
-- Tester config dns
-- Revers proxy et le web
+## Problèmes rencontrés
+Au niveau de la configuration su serveur DNS des 2 sites, la question s'est posée à propos des adresses ip à leur attribuer. En effet, n'ayant qu'une seule adresse publique, il a fallu réfléchir à une solution.
+## Choses à faire pour jeudi 09/02
+- Reconfigurer un des firewalls suite à une erreur de configuration
+- Donner accès proxmox via le wifi dans la classe
+- Tester la configuration dns
+- Configurer le Reverse proxy et le serveur web
 - Déployer la db
-- Faire l'AD
-- Rapport, expliquer les shémas
-
-
-
-
-aucun ? ^^
+- Configurer l'AD
+- Rédiger les rapports et expliquer les différentsschémas
