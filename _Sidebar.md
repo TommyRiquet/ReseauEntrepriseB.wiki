@@ -17,11 +17,11 @@
 
 # 3. Résumés journaliers
 
- * [[Résumé lundi 06]]
- * [[Résumé mardi 07]]
- * [[Résumé mercredi 08]]
- * [[Résumé jeudi 09]]
- * [[Résumé vendredi 10]]
+ * [[Lundi 06]]
+ * [[Mardi 07]]
+ * [[Mercredi 08]]
+ * [[Jeudi 09]]
+ * [[Vendredi 10]]
 
 
 # 4. Réunions diverses
