@@ -7,7 +7,7 @@
 - Animateur : Firmin?
 - Scribe : Kevin
 
-## Avancements / déroulement de la journée
+## Avancements / Déroulement de la journée
 La journée a débuté par la réunion du matin afin de prioriser les tâches à réaliser et de les répartir entre les différentes sous-équipes.
 
 Au terme de cette réunion, les différentes équipes se sont lancées dans leurs tâches respectives. Ainsi les tâches suivantes ont été réalisées :
