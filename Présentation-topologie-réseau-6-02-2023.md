@@ -27,7 +27,7 @@ Un troisième firewall devant la zone Users uniquement n'est pas nécessaire car
 Comme les 2 firewalls sont mis en cascade, ils doivent être de types différents.  
 
 ### Switches
-Il n'est nécessaire de mettre un switch L3 dans la Trusted Zone et dans la DMZ. un switch L2 suffit car gérer les acces lists côté switch n'a pas de sens, le firewall peut le faire et de manière plus précise.  
+Il n'est pas nécessaire de mettre un switch L3 dans la Trusted Zone ni dans la DMZ. Un switch L2 suffit car gérer les acces lists côté switch n'a pas de sens, le firewall peut le faire et de manière plus précise.  
 
 ### DNS
 Bind est le logiciel choisi pour le service DNS.  
