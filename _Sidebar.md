@@ -22,29 +22,23 @@
  * [[Jeudi 09]]
  * [[Vendredi 10]]
 
-
-# 4. Réunions diverses
- * [[Présentation topologie réseau 6/02/2023]]
- * [[Notes matin 7/02/2023]]
- * [[Notes matin 8/02/2023]]
-
-# 5. Schémas
+# 4. Schémas
  * [[Schéma réseau]]
  * [[Schéma DB]]
 
-# 6. Configurations réseau
+# 5. Configurations réseau
  * [[Routeurs]]
  * [[Switches]]
  * [[Serveurs]]
  * [[Linksys]]
 
-# 7. Proxmox, VMs et containers
+# 6. Proxmox, VMs et containers
  * [[Proxmox]]
  * [[VM Zones]]
  * [[VM Firewalls]]
  * [[Containers]]
 
-# 8. Services
+# 7. Services
  * [[Web]]
  * [[DB]]
  * [[DNS]]
@@ -52,3 +46,8 @@
  * [[AD/DHCP]]
  * [[Reverse Proxy]]
  * [[SNMP]]
+
+# 8. Réunions diverses
+ * [[Présentation topologie réseau 6/02/2023]]
+ * [[Notes matin 7/02/2023]]
+ * [[Notes matin 8/02/2023]]
