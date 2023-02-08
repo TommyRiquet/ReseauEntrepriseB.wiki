@@ -1,7 +1,6 @@
 # Rapport du lundi 06/02
 
-- Animateur : /
-- Scribe : /
+- Animateur : Marina
 - Secrétaire : Alexandre
 
 ## Avancements / Déroulement de la journée
@@ -21,9 +20,6 @@ Les tâches suivantes ont été réalisées:
 
 ## POINTS FORTS DE LA JOURNEE
 Pour un début, les objectifs de la journée ont plus ou moins été atteints et nous avons une équipe assez motivée dans laquelle tout le monde a l’air concerné.
-
-
-
 
 ## Problèmes rencontrés
 La prise en main des serveurs physiques n’a pas été évidente car c’était la première fois pour nous tous. Néanmoins, nous avons pu démarrer grâce aux conseils d’un étudiant du groupe A.
