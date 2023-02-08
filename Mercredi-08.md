@@ -8,4 +8,16 @@ comme d'habitude, la journée a débuté par une réunion entre les différents 
 
 ## Problemes rencontres
 
+## Chose à faire pour jeudi 09/02
+- Refaire firewall
+- Donner accès proxmox internet dans la classe
+- Tester config dns
+- Revers proxy et le web
+- Déployer la db
+- Faire l'AD
+- Rapport, expliquer les shémas
+
+
+
+
 aucun ? ^^
