@@ -1,5 +1,4 @@
-# 1. Projet
-### Présentation
+# 1. Présentation Projet
 * [[Description]]
 * [[Logo]]
 
@@ -39,13 +38,13 @@
  * [[Serveurs]]
  * [[Linksys]]
 
-# 7. Configurations Proxmox, VMs et containers
+# 7. Proxmox, VMs et containers
  * [[Proxmox]]
  * [[VM zones]]
  * [[VM firewalls]]
  * [[Containers]]
 
-# 8. Configuration services
+# 8. Services
  * [[Web]]
  * [[DB]]
  * [[DNS]]
