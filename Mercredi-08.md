@@ -18,4 +18,4 @@ Au niveau de la configuration su serveur DNS des 2 sites, la question s'est pos�
 - Configurer le Reverse proxy et le serveur web
 - Déployer la db
 - Configurer l'AD
-- Rédiger les rapports et expliquer les différentsschémas
+- Rédiger les rapports et expliquer les différents schémas
