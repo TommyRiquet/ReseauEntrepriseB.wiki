@@ -30,18 +30,18 @@
 
 # 5. Schémas
  * [[Schéma réseau]]
- * [[Schémas DB]]
+ * [[Schéma DB]]
 
 # 6. Configurations réseau
- * [[Routeur]]
+ * [[Routeurs]]
  * [[Switches]]
  * [[Serveurs]]
  * [[Linksys]]
 
 # 7. Proxmox, VMs et containers
  * [[Proxmox]]
- * [[VM zones]]
- * [[VM firewalls]]
+ * [[VM Zones]]
+ * [[VM Firewalls]]
  * [[Containers]]
 
 # 8. Services
