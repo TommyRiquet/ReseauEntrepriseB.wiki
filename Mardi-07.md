@@ -1,29 +1,28 @@
 # Rapport du mardi 07/02
 
-- Animateur : 
-- Scribe : MOMIN Maxime
+- Animateur : Marina Quadu
+- Scribe : Maxime Momin
 
-## Avancements / déroule de la journee
-La journée a débutée par la réunion du matin afin de prioriser les taches à réaliser et par la même occasion de se les repartir entre les différentes sous-équipes.
+## Avancements / déroulement de la journée
+La journée a débuté par la réunion du matin afin de prioriser les tâches à réaliser et de les répartir entre les différentes sous-équipes.
 
-Au terme de cette réunion; les différentes équipes se sont lancées dans leurs taches respectives. Ainsi les taches suivantes ont été realisées:
-* finalisation et validation des schémas physiques et logiques de l'infrastructure réseau.
+Au terme de cette réunion, les différentes équipes se sont lancées dans leurs tâches respectives. Ainsi les tâches suivantes ont été réalisées :
+* finalisation et validation des schémas physique et logique de l'infrastructure réseau.
 * set up frontend + backend du site web
 * câblage physique des équipements (ROUTEUR, SERVEURS, ACCESS POINT) 
 
 
-## Problemes rencontres
+## Problèmes rencontrés
+Au niveau physique, quelques câbles défectueux nous ont fait perdre du temps.
+La configuration physique de l'infrastructure sur base du schéma logique a été compliquée à mettre en oeuvre car on avait du mal à visualiser l'ensemble. De plus, on n'arrivait pas à connecter aux terminaux du matériel dû au câble capricieux + pc ne reconnaissait pas le câble.
+La configuration Wifi a été plus compliquée que prévu dû une fois de plus à un câble défectueux.
 
 ## Chose à faire pour mercredi 08/02
-- Config proxmox
-- Shema physique avec port, adressage, noms,..
-- Finir backend du site
-- Créer dockeur, firewall et vm
-- Faire les vlans du switch
+- Terminer la configuration de Proxmox
+- Refonte du schéma physique avec port, adressage, noms,..
+- Terminer le backend du site
+- Créer les différents dockers, firewall et vm
+- Configurer les vlans du switch
 - Sécurité web
 - Documentation, rapport
 
-
-
-
-aucun ? ^^
