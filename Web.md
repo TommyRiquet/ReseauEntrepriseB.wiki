@@ -66,7 +66,7 @@ Cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une pag
 
 - [ ] Une fois le bouton cliqué, je reviens bien sur la page d'accueil.
 
-# Déploiement
+# choix de développement
 
 ## répartition
 
@@ -83,6 +83,8 @@ Technologie la plus générique et la plus simple à déployé. Elle permet éga
 choix fait par soucis de facilité afin de pouvoir recycler nos anciens projets. C'est la technologie évidente car c'est celle qui a été la plus utilisée par les membres de notre groupe
 
 ### Postgre
+
+# mise en place déploiement
 
 
 
