@@ -65,3 +65,11 @@ Cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une pag
 ### critères d'acceptation
 
 - [ ] Une fois le bouton cliqué, je reviens bien sur la page d'accueil.
+
+# Déploiement
+
+## technologie utilisée
+
+### nginx
+
+Technologie la plus générique et la plus simple à déployé. Elle permet également de faire du multithread avec les requètes donc dans le doute elle est la meilleure solution. [Ici un lien d'analyse plus détaillé](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-WEB).
