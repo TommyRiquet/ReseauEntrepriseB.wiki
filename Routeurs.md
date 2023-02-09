@@ -1,3 +1,8 @@
+| VLAN | IP | Interface |
+| ------------- | ------------- || ------------- |
+| Content Cell  | Content Cell  || ------------- |
+| Content Cell  | Content Cell  || ------------- |
+
 <details>
 <summary>Config routeur</summary>
 
