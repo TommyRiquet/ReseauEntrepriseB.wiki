@@ -17,6 +17,7 @@ Comme d'habitude, la journée a débuté par une réunion entre les différents 
 - Switch : configuration des VLANs -> Matthieu, Firmin, Quentin
 - Sécu web -> Arnaud, Marina
 - Structure wiki -> Alexandre, Marina
+- Config dns -> brice, alexandre
 
 ## Problèmes rencontrés
 Au niveau de la configuration su serveur DNS des 2 sites, la question s'est posée à propos des adresses ip à leur attribuer. En effet, n'ayant qu'une seule adresse publique, il a fallu réfléchir à une solution.  
