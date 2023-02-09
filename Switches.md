@@ -1,11 +1,14 @@
+| VLAN | Nom | Mode |
+| ------------- | ------------- | ------------- |
+| VLAN101  | Management  | access |
+| VLAN102  | IT  | access |
+| VLAN102-7  | /  | trunk |
+| VLAN103  | Admin  | access |
+| VLAN104  | Direction  | access |
+| VLAN105  | Invité  | access |
+| VLAN106  | Web  | access |
+| VLAN107  | Secrétariat  | access |
 
-VLAN101 (MGMT) en mode access <br>
-VLAN102 (IT) en mode access <br>
-VLAN103 (ADMIN) en mode access <br>
-VLAN104 (Direction) en mode access <br>
-VLAN105 (Invité) en mode access <br>
-VLAN106 (Web) en mode access  <br>
-VLAN107 (Secrétariat) en mode access <br>
 
 <details>
 <summary>Config du Switch</summary>
