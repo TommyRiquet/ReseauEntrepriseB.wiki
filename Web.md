@@ -62,29 +62,31 @@ Cette fonctionnalité permet à un formateur/administrateur d'ajouter un "livre"
 
 Cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une page de formation afin de finir la consultation.
 
-### critères d'acceptation
+### Critères d'acceptation
 
 - [ ] Une fois le bouton cliqué, je reviens bien sur la page d'accueil.
 
-# choix de développement
+# Choix de développement
 
-## répartition
+## Répartition
 
-nous avons déployer le site sur 2 containers différents. Le Frontend et le Backend se trouvent sur une machine France sous l'IPV4 "10.0.110.3". Nous les avons par contre séparer en 2 containers différents et ce qui les différencie est le port exposé. Le backend communiquera sur le port 3001 et le frontend le fera sur les ports 80 et 443. La base de donnée sera déployée sur un container dans une autre machine par soucis de sécurité. Elle sera placée dans une DMZ séparée car elle possède des saut indirect vers l'extérieur via le backend. Sa machine possède l'IPV4 "10.0.140.1" et communiquera par le port 5432 (car nous utilisons PostgreSQL).
+Nous avons déployé le site sur 2 containers différents. Le Frontend et le Backend se trouvent sur une machine France sous l'IPV4 "10.0.110.3".   
+Nous les avons par contre séparées en 2 containers différents et ce qui les différencie est le port exposé. Le backend communique sur le port 3001 et le frontend utilise les ports 80 et 443.   
+La base de données est déployée sur un container dans une autre machine par soucis de sécurité. Elle est placée dans une DMZ séparée mais pas complètement isolée car elle réalise des sauts indirects vers l'extérieur via le backend. L'adresse IPv4 de cette machine est 10.0.140.1 et communique par le port 5432 (car nous utilisons PostgreSQL).
 
-## technologie utilisée
+## Technologies utilisées
 
-### nginx
+### Nginx
 
-Technologie la plus générique et la plus simple à déployé. Elle permet également de faire du multithread avec les requêtes donc dans le doute elle est la meilleure solution. [Ici un lien d'analyse plus détaillé](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-WEB).
+Technologie la plus générique et la plus simple à déployer. Elle permet également de faire du multithread avec les requêtes donc dans le doute elle est la meilleure solution. [Ici un lien d'analyse plus détaillé](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-WEB).
 
 ### Node.js React
 
-choix fait par soucis de facilité afin de pouvoir recycler nos anciens projets. C'est la technologie évidente car c'est celle qui a été la plus utilisée par les membres de notre groupe
+Choix fait par soucis de facilité afin de pouvoir recycler nos anciens projets. C'est la technologie évidente car c'est celle qui a été la plus utilisée par les membres de notre groupe
 
-### Postgre
+### PostgreSQL
 
-# mise en place déploiement
+# Mise en place déploiement
 
 
 
