@@ -8,7 +8,7 @@
  * [Règlement Interne](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Gestion-de-Projet#r%C3%A8glement-interne)
  * [Etapes](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Gestion-de-Projet#etapes-%C3%A0-suivre)
 
-# 3. Résumés journaliers
+# [3. Résumés journaliers](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9sum%C3%A9s-Journaliers)
 
  * [[Lundi 06]]
  * [[Mardi 07]]
