@@ -87,7 +87,9 @@ Technologie la plus générique et la plus simple à déployer. Voici une liste 
 - peut poser des problèmes avec des modules dynamiques.
 - plus performant que Apache grâce à sa capacité à faire plusieurs requêtes par thread. 
 
-Les choix principaux se tournaient entre Apache et Nginx mais les choix se ont été guidés sur Nginx par un choix basé sur l'expérience d'utilisation. Ayant un site léger il entre dans les caractéristiques suffisantes autant dans Apache que Nginx. 
+Les choix principaux se tournaient entre Apache et Nginx mais les choix se ont été guidés sur Nginx par un choix basé sur l'expérience d'utilisation. Ayant un site léger il entre dans les caractéristiques suffisantes autant dans Apache que Nginx, le choix se porte donc sur la préférence.
+
+Nous allons ajouter un 3ème container avec Nginx que nous allons configurer pour qu'il fasse office de reverse proxy. 
 
 [Ici un lien d'analyse plus détaillé](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-WEB).
 
