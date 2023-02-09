@@ -68,11 +68,12 @@ Cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une pag
 
 # Choix de développement
 
-## Répartition
+## Répartition et choix de déploiement 
 
 Nous avons déployé le site sur 2 containers différents. Le Frontend et le Backend se trouvent sur une machine France sous l'IPV4 "10.0.110.3".   
-Nous les avons par contre séparées en 2 containers différents et ce qui les différencie est le port exposé. Le backend communique sur le port 3001 et le frontend utilise les ports 80 et 443.   
-La base de données est déployée sur un container dans une autre machine par soucis de sécurité. Elle est placée dans une DMZ séparée mais pas complètement isolée car elle réalise des sauts indirects vers l'extérieur via le backend. L'adresse IPv4 de cette machine est 10.0.140.1 et communique par le port 5432 (car nous utilisons PostgreSQL).
+Nous les avons par contre séparées en 2 containers différents et ce qui les différencie est le port exposé. Le backend communique sur le port 3001 et le frontend utilise les ports 80 et 443. 
+
+La base de données est déployée sur un container dans une autre machine par soucis de sécurité. Elle est placée dans une DMZ séparée mais pas complètement isolée car elle réalise des sauts indirects vers l'extérieur via le backend. L'adresse IPv4 de cette machine est 10.0.140.1 et communique par le port 5432 (car nous utilisons PostgreSQL). Nous avons créé une image dockerfile qui permettra de configurer le container avec le script situé dans le fichier DB.
 
 ## Technologies utilisées
 
@@ -98,10 +99,6 @@ Nous allons ajouter un 3ème container avec Nginx que nous allons configurer pou
 Choix fait par soucis de facilité afin de pouvoir recycler nos anciens projets. C'est la technologie évidente car c'est celle qui a été la plus utilisée par les membres de notre groupe. L'accent n'étant pas porté sur le web nous n'avons pas pris plus de temp à se poser la question.
 
 [Voici un lien pour une analyse plus complète](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Analyse-technique#frontend)
-
-# Mise en place déploiement
-
-
 
 # Choix technologies backend
 
