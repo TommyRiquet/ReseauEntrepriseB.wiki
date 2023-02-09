@@ -107,26 +107,7 @@ named -g
 
 **Voilà votre serveur BIND mis à jour !** 👍 
 
-## Procédure à suivre en cas de modification d'adresse ip pour un serveur dans la zone externe de l'entreprise :
 
-Si il arrive, pour diverse raisons, qu'un serveur change d'adresse ip, il faut suivre une certaine procédure pour que le DNS continue de fonctionner correctement.
-
-Premièrement il faut, dans le fichier de zone, localiser l'endroit ou les Ressources Records de type A son définit.
-
-Voici un exemple:
-
-``` 
-ns          IN      A       192.168.0.1
-b2b         IN      A       192.168.0.2
-mail        IN      A       192.168.0.3
-``` 
-
-Deuxièmement, il faut localiser la ligne correspondant au service que l'on veut dont on veut changer l'adresse IP.
-
-Par exemple,  si on veut changer l'adresse IP du sereur Mail en 192.168.0.5, la ligne deviendra:
-``` 
-mail        IN      A       192.168.0.5
-``` 
 
 ## Procédure à suivre en cas d'ajout d'un nouveau serveur dans la zone externe de l'entreprise :
 
@@ -135,15 +116,12 @@ Les modifications devrons s'effectuer dans le fichier de la zone dans lequel vou
 Imaginons que notre fichier de configuration contient les informations suivantes:
 
 ``` 
-@           IN     NS      ns.l2-5.ephec-ti.be.
-@           IN     MX      10 mail
+@           IN     NS      ns.fr.brainwash-corp.org.
+@           IN     MX      10 relais
 ;
-ns          IN      A       192.168.0.1
-b2b         IN      A       192.168.0.2
-mail        IN      A       192.168.0.3
-
-smtp        IN      CNAME    mail
-imap        IN      CNAME    mail
+ns          IN      A       193.190.65.84
+reverse_proxy         IN      A       193.190.65.84
+relais 	IN	A		193.190.65.84
 
 ;
 ``` 
@@ -151,7 +129,7 @@ imap        IN      CNAME    mail
 Imaginons que l'on veut ajouter un serveur web, on devra alors ajouter une ligne de cette forme:
 
 ``` 
-www         IN      A       192.168.0.4
+www         IN      A       193.190.65.84
 ``` 
 
 - La première partie **indique le nom du serveur** dans la résolution de nom. 
