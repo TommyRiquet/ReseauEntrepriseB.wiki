@@ -1,11 +1,8 @@
 | VLAN | IP | Interface |
-| ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | ------------- |
-| Content Cell  | Content Cell  | ------------- |
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| VLAN99  | 10.0.99.254  | Fa0/1/3 |
+| VLAN89  | 10.0.89.254  | Fa0/1/2 |
+| VLAN100  | 10.0.100.1  | Fa0/1/1 |
+| VLAN200  | 10.0.200.1  | Fa0/1/0 |
 
 <details>
 <summary>Config routeur</summary>
