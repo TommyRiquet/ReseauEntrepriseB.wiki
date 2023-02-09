@@ -26,11 +26,11 @@
  * [Serveurs](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Configurations-r%C3%A9seau#serveurs)
  * [Linksys](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Configurations-r%C3%A9seau#linksys)
 
-# 6. Proxmox, VMs et containers
- * [[Proxmox]]
- * [[VM Zones]]
- * [[VM Firewalls]]
- * [[Containers]]
+# [6. Proxmox, VMs et containers](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Proxmox,-VMs-et-containers)
+ * [Proxmox](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Proxmox,-VMs-et-containers#proxmox)
+ * [VM Zones](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Proxmox,-VMs-et-containers#vm-zones)
+ * [VM Firewalls](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Proxmox,-VMs-et-containers#pfsense)
+ * [Containers](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Proxmox,-VMs-et-containers#containers)
 
 # 7. Services
  * [[Web]]
