@@ -41,11 +41,11 @@
  * [[AD/DHCP]]
 
 
-# 8. Sécurité
- * [[RGPD]]
- * [[Relais SMTP]]
- * [[Reverse Proxy]]
- * [[SNMP]]
+# [8. Sécurité](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9)
+ * [RGPD](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#rgpd)
+ * [Relais SMTP](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#relais-smtp)
+ * [Reverse Proxy](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#reverse-proxy)
+ * [SNMP](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#snmp)
 
 # 9. Réunions et prises de notes diverses
  * [[Présentation topologie réseau 6/02/2023]]
