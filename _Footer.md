@@ -13,3 +13,4 @@
 * ROELAND Quentin
 * VANDERHULST Pauline
 * DELANNOIT Gregoire
+* MONTALTO Logan
