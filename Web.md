@@ -78,7 +78,18 @@ La base de données est déployée sur un container dans une autre machine par s
 
 ### Nginx
 
-Technologie la plus générique et la plus simple à déployer. Elle permet également de faire du multithread avec les requêtes donc dans le doute elle est la meilleure solution. [Ici un lien d'analyse plus détaillé](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-WEB).
+Technologie la plus générique et la plus simple à déployer. Voici une liste non-exhaustive de caractéristiques liée à Nginx.
+
+- Gratuit
+- Backup disponible mais sans personnalisation.
+- peu flexible dans la personnalisation.
+- Nginx joue le rôle de reverse proxy donc il n'est pas nécessaire d'en implémenter un dans l'infra.
+- peut poser des problèmes avec des modules dynamiques.
+- plus performant que Apache grâce à sa capacité à faire plusieurs requêtes par thread. 
+
+Les choix principaux se tournaient entre Apache et Nginx mais les choix se ont été guidés sur Nginx par un choix basé sur l'expérience d'utilisation. Ayant un site léger il entre dans les caractéristiques suffisantes autant dans Apache que Nginx. 
+
+[Ici un lien d'analyse plus détaillé](https://github.com/CardinPatson/SysAdmin/wiki/Analyse-service-WEB).
 
 ### Node.js React
 
