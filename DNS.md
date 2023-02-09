@@ -1,11 +1,11 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service DNS externe (SOA) se trouvent [ici](https://github.com/Pourbaix/ProjetAdminII/tree/main/SOA%20EXTERNE). 
+Les fichiers de configuration du service DNS externe (SOA) se trouvent [ici](https://github.com/TommyRiquet/ReseauEntrepriseB/tree/soa-externe/SOA%20EXTERNE). 
 
 Ils sont organisés de la manière suivante : 
 
-- Le fichier [l2-5.ephec-ti.be](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/l2-5.ephec-ti.be) qui représente la zone externe de l'entreprise avec les différents Ressource Records disponibles.
-- Le fichier [named.conf](https://github.com/Pourbaix/ProjetAdminII/blob/main/SOA%20EXTERNE/named.conf) qui est le fichier de configuration du SOA externe et qui lui donne ses directives.
+- Le fichier [db.fr.brainwash-corp.org](https://github.com/TommyRiquet/ReseauEntrepriseB/tree/soa-externe/SOA%20EXTERNE) qui représente la zone externe de l'entreprise avec les différents Ressource Records disponibles.
+- Le fichier [named.conf](https://github.com/TommyRiquet/ReseauEntrepriseB/tree/soa-externe/SOA%20EXTERNE) qui est le fichier de configuration du SOA externe et qui lui donne ses directives.
 
 ## named.conf
 
@@ -37,24 +37,25 @@ c'est à dire:
 
 ``` 
 #Zone locale
-zone "l2-5.ephec-ti.be" {
-    type master;
-    file "/etc/bind/l2-5.ephec-ti.be";
+zone "fr.brainwash-corp.org" {
+    type master; //serveur authoritaire
+    file "/etc/bind/db.fr.brainwash-corp.org"; 
 };
 ``` 
 
-## Fichier de zone "l2-5.ephec-ti.be"
+## Fichier de zone "db.fr"
 
 ### Ce fichier peut être découpé en deux parties:
 
-### - Configuration de la zone globale à proprement dit (l2-5.ephec-ti.be):
+### - Configuration de la zone globale à proprement dit (fr.brainwash-corp.org):
 
-On peut y paramètrer la durée pour laquelle l'information sera valable, ici 2419200. 
+On peut y paramétrer la durée pour laquelle l'information sera valable, ici 2419200. 
 
 ``` 
 
+$ORIGIN fr.brainwash-corp.org.
 $TTL  604800
-@        IN    SOA     ns.l2-5.ephec-ti.be. kouetcheu.ephec.be (
+@     IN      SOA      ns.fr.brainwash.org. admin.fr.brainwash.org. (
                                   2021060809         ; Serial
                                   43200      ; Refresh
                                   7100      ; Retry
@@ -68,23 +69,12 @@ $TTL  604800
 On remarque que chaque service possède une ligne qui lui est dédiée dans la configuration. Ces lignes sont appellées Ressource Records et indiquent pour chaque type de requêtes (NS, MX, A, AAA, etc) à quelle serveur elles correspondent.
 
 ``` 
-@           IN     NS      ns.l2-5.ephec-ti.be.
-@           IN     MX      10 mail
+@           IN     NS      ns.fr.brainwash-corp.org.
+@           IN     MX      10 relais
 ;
-
-ns          IN      A       176.96.231.186
-b2b         IN      A       176.96.231.186
-www         IN      A       176.96.231.186
-mail        IN      A       176.96.231.186
-sip         IN      A       176.96.231.186
-_sip._udp.l2-5.ephec-ti.be. 86400	SRV	0	0	5060	sip
-_sip._tcp.l2-5.ephec-ti.be. 86400	SRV     0	0	5060	sip
-;
-
-smtp        IN      CNAME    mail
-imap        IN      CNAME    mail
-
-;
+ns          IN      A       193.190.65.84
+reverse_proxy         IN      A       193.190.65.84
+relais 	IN	A		193.190.65.84
 ``` 
 
 # Maintenance
