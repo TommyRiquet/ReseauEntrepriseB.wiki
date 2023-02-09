@@ -97,6 +97,8 @@ Nous allons ajouter un 3ème container avec Nginx que nous allons configurer pou
 
 Choix fait par soucis de facilité afin de pouvoir recycler nos anciens projets. C'est la technologie évidente car c'est celle qui a été la plus utilisée par les membres de notre groupe. L'accent n'étant pas porté sur le web nous n'avons pas pris plus de temp à se poser la question.
 
+[Voici un lien pour une analyse plus complète](https://github.com/TommyRiquet/Dev3-GP11-Jaune2/wiki/Analyse-technique#frontend)
+
 # Mise en place déploiement
 
 
