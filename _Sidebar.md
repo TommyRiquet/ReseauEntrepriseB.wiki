@@ -20,11 +20,11 @@
  * [Schéma réseau](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Sch%C3%A9mas#sch%C3%A9ma-r%C3%A9seau)
  * [Schéma DB](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Sch%C3%A9mas#sch%C3%A9ma-de-la-base-de-donn%C3%A9es)
 
-# 5. Configurations réseau
- * [[Routeurs]]
- * [[Switches]]
- * [[Serveurs]]
- * [[Linksys]]
+# [5. Configurations réseau](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Configurations-r%C3%A9seau)
+ * [Routeurs](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Configurations-r%C3%A9seau#routeurs)
+ * [Switches](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Configurations-r%C3%A9seau#switches)
+ * [Serveurs](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Configurations-r%C3%A9seau#serveurs)
+ * [Linksys](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Configurations-r%C3%A9seau#linksys)
 
 # 6. Proxmox, VMs et containers
  * [[Proxmox]]
