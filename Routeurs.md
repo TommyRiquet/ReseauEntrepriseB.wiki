@@ -1,5 +1,6 @@
 <details>
 <summary>Config routeur</summary>
+
 ```
 EdgeRouter#sh run
 Building configuration...
@@ -116,4 +117,5 @@ line vty 0 4
 scheduler allocate 20000 1000
 end
 ```
+
 <details>
