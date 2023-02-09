@@ -1,7 +1,7 @@
 
 |Méthode | / |  Déscription |
 | ------------- | ------------- | ------------- |
-| GET  | /users | Recupere l'entiereté de la table users |
+| GET  | /users | Récupère l'entiereté de la table users |
 | GET  | /users/updateFormer  | Récuperer les utilisateurs avec le role waiting  |
 | GET  | /users/authentification  | Authentifie les users qui se connecte au site  |
 | GET  | /formations | Récupérer toutes les formations  |
