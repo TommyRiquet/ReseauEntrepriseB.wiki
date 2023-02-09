@@ -43,12 +43,17 @@
  * [[API]]
  * [[DB]]
  * [[DNS]]
- * [[Mail/relais SMTP]]
+ * [[Mail]]
  * [[AD/DHCP]]
+
+
+# 8. Sécurité
+ * [[RGPD]]
+ * [[Relais SMTP]]
  * [[Reverse Proxy]]
  * [[SNMP]]
 
-# 8. Réunions et prises de notes diverses
+# 9. Réunions et prises de notes diverses
  * [[Présentation topologie réseau 6/02/2023]]
  * [[Notes matin 7/02/2023]]
  * [[Notes matin 8/02/2023]]
