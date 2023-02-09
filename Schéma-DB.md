@@ -1,5 +1,7 @@
+<p align="center">
+    ![schema DB](https://github.com/TommyRiquet/ReseauEntrepriseB/blob/web/images/schemaDB.png)
+</p>
 
-![schema DB](https://github.com/TommyRiquet/ReseauEntrepriseB/blob/web/images/schemaDB.png)
 
 ## Decription du schéma de la base de données.
 
