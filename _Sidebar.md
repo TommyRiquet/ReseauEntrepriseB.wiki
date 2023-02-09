@@ -16,9 +16,9 @@
  * [[Jeudi 09]]
  * [[Vendredi 10]]
 
-# 4. Schémas
- * [[Schéma réseau]]
- * [[Schéma DB]]
+# [4. Schémas](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Sch%C3%A9mas)
+ * [Schéma réseau](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Sch%C3%A9mas#sch%C3%A9ma-r%C3%A9seau)
+ * [Schéma DB](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Sch%C3%A9mas#sch%C3%A9ma-de-la-base-de-donn%C3%A9es)
 
 # 5. Configurations réseau
  * [[Routeurs]]
