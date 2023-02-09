@@ -1,18 +1,12 @@
-# 1. Présentation Projet
-* [[Description]]
-* [[Logo]]
+# [1. Introduction](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki)
+* [Présentation du Projet](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki#pr%C3%A9sentation-du-projet)
+* [Présentation du Groupe](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki#pr%C3%A9sentation-du-groupe)
+* [Liens/Outils](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki#liensoutils)
 
-### Liens/Outils
-
-* [[Application]]
-* [[Gestionnaire de tâches]]
-* [[Gestionnaire de temps]]
-
-# 2. Organisation
-
- * [[Rôles]]
- * [[Charte]]
- * [[Etapes à suivre]]
+# [2. Gestion de Projet](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Gestion-de-Projet)
+ * [Rôles](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Gestion-de-Projet#r%C3%B4les)
+ * [Règlement Interne](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Gestion-de-Projet#r%C3%A8glement-interne)
+ * [Etapes](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/Gestion-de-Projet#etapes-%C3%A0-suivre)
 
 # 3. Résumés journaliers
 
