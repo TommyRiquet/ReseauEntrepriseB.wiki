@@ -47,8 +47,8 @@
  * [Reverse Proxy](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#reverse-proxy)
  * [SNMP](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#snmp)
 
-# 9. Réunions et prises de notes diverses
- * [[Présentation topologie réseau 6/02/2023]]
- * [[Notes matin 7/02/2023]]
- * [[Notes matin 8/02/2023]]
- * [[Notes matin 9/02/2023]]
+# [9. Réunions et prises de notes diverses](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9unions-et-prises-de-notes-diverses)
+ * [Présentation topologie réseau 6/02/2023](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9unions-et-prises-de-notes-diverses#pr%C3%A9sentation-topologie-r%C3%A9seau-6022023)
+ * [Notes matin 7/02/2023](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9unions-et-prises-de-notes-diverses#notes-matin-7-02-2023)
+ * [Notes matin 8/02/2023](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9unions-et-prises-de-notes-diverses#notes-de-r%C3%A9union-8022023)
+ * [Notes matin 9/02/2023](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9unions-et-prises-de-notes-diverses#notes-de-r%C3%A9union-9022023)
