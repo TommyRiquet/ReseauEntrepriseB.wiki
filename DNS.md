@@ -1,3 +1,11 @@
+# Organisation des deux réseaux 
+
+Nous sommes supposés mettre en place deux réseaux distants (France, Canada). Pour chacun de ces réseaux nous avons un service DNS publique qui répondra aux requêtes DNS venant de l'extérieur. Le problème pour ce projet est que nous avons une unique adresse publique à partager pour les deux réseaux supposés distants. 
+
+Nous devrions atteindre les différents services d'un réseau à l'aide de son adresse publique. .........
+
+
+
 # Organisation des configurations 
 
 Les fichiers de configuration du service DNS externe (SOA) se trouvent [ici](https://github.com/TommyRiquet/ReseauEntrepriseB/tree/soa-externe/SOA%20EXTERNE). 
