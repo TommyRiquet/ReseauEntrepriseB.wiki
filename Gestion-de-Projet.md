@@ -1,5 +1,4 @@
-# Gestion de projet
-
+# Rôles
 ## Rôles internes à l'équipe
 
 Ces rôles servent à définir la ou les personnes responsables d'un aspect précis du projet. Elle ne sera pas seule à travailler dessus mais sera en charge de l'organisation et de l'avancement de cet aspect.
@@ -126,7 +125,7 @@ Représente le groupe et ses idées ....
 
 
 
-## Règlement interne
+# Règlement interne
 
 Chacun s’engage à être présent quotidiennement de 8h30-17h30.
 
@@ -146,7 +145,7 @@ Le gestionnaire de ressources Github permet de centraliser tout le
 projet.
 
 
-## Etapes à suivre:
+# Etapes à suivre:
 
 1. [x] La virtualisation choisie est Proxmox
 2. [x] Réfléchir aux différents services et serveurs à mettre en place
