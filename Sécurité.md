@@ -1,3 +1,4 @@
+# RGPD
 ## Qu'est ce que le RGPD
 
 Le RGPD ou règlement général sur la protection des données est un règlement de l'Union européenne qui constitue le texte de référence en matière de protection des données à caractère personnel. Il renforce et unifie la protection des données pour les individus au sein de l'Union européenne. [ref](https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es)  
@@ -49,3 +50,8 @@ Rien n'est encore mis en place mais nous envisageons l'apparition d'une notifica
 m.quadu@students.ephec.be   
 
 
+# Relais SMTP
+
+# Reverse Proxy
+
+# SNMP
