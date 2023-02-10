@@ -29,10 +29,13 @@ Il existe plusieurs attaque possible qui peuvent arriver contre les serveurs mai
 
 # Configuration des moyens de contre-mesures :
 Voici comment nous aurions fait pour contrer les mesures.
+
+## SpamAssasin 
+
 -	Il faut d'abord installer et configurer SpamAssassin grâce à cette commande.<br>
 ```apt-get install spamassassin libmail-spf-query-perl```
--	Il y à deux fichier à configurer <br>
-1. Le premer se trouve dans /etc/spamassassin/local.cf. Voici la configuration <br>
+-	Il y a deux fichier à configurer <br>
+1. Le premer se trouve dans **/etc/spamassassin/local.cf**. Voici la configuration <br>
 ```
 # SpamAssassin Configuration
 rewrite_header Subject  *****SPAM*****
@@ -42,6 +45,13 @@ required_score          5.0
 skip_rbl_checks         0
 report_safe             0
 ```
+2. Le deuxième se trouve dans **/etc/default/spamassassin**. <br>
+Il faut changer le ```ENABLE=0``` en ```ENABLE=1``` pour activier SpamAssassin.
+
+3. Il faut ensuite redémarrer SpamAssassin gràce à <br>
+```/etc/init.d/spamassassin restart```
+
+## OpenDKIM
 
 
 
