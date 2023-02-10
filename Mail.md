@@ -78,9 +78,9 @@ InternalHosts
 ```nano /etc/opendkim/TrustedHosts```
 -	Ajouter la ligne ```*brainwash-corp.org``` pour autoriser toues les adresses email contenue dans ce domaine.
 -	Il faut générer les clés publiques et privées. Créer un dossier pour le domaine dans le dossier des clés : <br>
-```mkdir /etc/opendkim/keys/l1-3.ephec-ti.be```
+```mkdir /etc/opendkim/keys/brainwash-corp.org```
 -	Pour créer les clés, on peut utiliser l'outil opendkim-genkey. <br>
-```opendkim-genkey -b 1024 -d l1-3.ephec-ti.be -D /etc/opendkim/keys/l1-3.ephec-ti.be -s default -v```
+```opendkim-genkey -b 1024 -d brainwash-corp.org -D /etc/opendkim/keys/brainwash-corp.org -s default -v```
 -	Pour que opendkim doit être le propriétaire des clés pour les utiliser. <br>
 ```chown opendkim:opendkim /etc/opendkim/keys -R ```
 -	Mettre la clé publique dans la configuration de notre DNS. <br>
