@@ -27,6 +27,23 @@ Il existe plusieurs attaque possible qui peuvent arriver contre les serveurs mai
 -	Pour qu'aucune personne mal intentionnée ne puisse lire les échanges il est possible de les crypter avec du cryptage TLS.
 -	Il existe SpamAssassin est un excellent logiciel pour éliminer le SPAM de manière drastique.
 
+# Configuration des moyens de contre-mesures :
+Voici comment nous aurions fait pour contrer les mesures.
+-	Il faut d'abord installer et configurer SpamAssassin grâce à cette commande.<br>
+```apt-get install spamassassin libmail-spf-query-perl```
+-	Il y à deux fichier à configurer <br>
+1. Le premer se trouve dans /etc/spamassassin/local.cf. Voici la configuration <br>
+```
+# SpamAssassin Configuration
+rewrite_header Subject  *****SPAM*****
+use_bayes               1
+bayes_auto_learn        1
+required_score          5.0
+skip_rbl_checks         0
+report_safe             0
+```
+
+
 
 
 
