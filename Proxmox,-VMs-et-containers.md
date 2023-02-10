@@ -59,9 +59,9 @@ Ensuite, nous devons associer ces Vlans à des interfaces logiques du firewall. 
 
 ### Configuration du vpn ipsec intersite
 
-Nous avons créer un vpn entre les site france et canada afin de permettre la communication entre ceux-ci. Pour ca nous avons commencer par créer une liaisons entre les deux site. Ensuite nous avons écris tous les tunnels vers les différents Vlan de l'autre site afin qu'on puisse communiqué avec toute l'infrastructure. Dedans nous avons indiquer l'IP concernée, le protocole et une adresse pour tester la connexion. 
-Ensuite nous avons rajouter des règles au firewall pour permettre au différentes IP de communiqué entre les site.
-Et pour finir nous avons ouvert la connexion entre les site pour permettre la communication  
+Nous avons créé un vpn entre les site France et Canada afin de permettre la communication entre ceux-ci. Pour ça, nous avons commencé par créer une liaison entre les deux sites. Ensuite, nous avons écrit tous les tunnels vers les différents Vlan de l'autre site afin qu'on puisse communiquer avec toute l'infrastructure. Dedans, nous avons indiqué l'IP concernée, le protocole et une adresse pour tester la connexion.
+Ensuite, nous avons rajouté des règles au firewall pour permettre au différentes IP de communiqué entre les sites.
+Et pour finir nous avons ouvert la connexion entre les sites pour permettre la communication  
 
 ![image](https://user-images.githubusercontent.com/71373028/218060649-ee2c9e13-2f96-4432-a7b8-ae4e4c4d0adb.png)
 ![image](https://user-images.githubusercontent.com/71373028/218060825-98d50104-e489-4580-b95a-f790d6cc2330.png)
