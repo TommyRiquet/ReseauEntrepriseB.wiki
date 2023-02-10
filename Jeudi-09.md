@@ -9,20 +9,20 @@
 
 ## Avancements / Déroulement de la journée
 
-la journée a débuté par une réunion et une répartition des taches. les taches suivantes ont été réalisés:
+La journée a débuté par une réunion et une répartition des tâches. Les tâches suivantes ont été réalisées:
 
-*  bd terminée
-*  frontend web terminée
-*  backend web terminée
-*  config dns terminée
+*  DB à terminer
+*  frontend web à terminer
+*  backend web à terminer
+*  config dns à terminer
 *  mise en place du vpn 
 
 
-taches prévues pour demain
+Tâches prévues pour demain
 
 * finalisation du rapport 
 * déploiement du service DNS et du web sur le proxmox
 
 
 ## Problèmes rencontrés
-Nous avons rencontrés de gros problèmes avec la configuration de l'infrastructure, notamment la création des machines virtuelles et des conteneurs sur les proxmox.
+Nous avons rencontré de gros problèmes avec la configuration de l'infrastructure, notamment la création des machines virtuelles et des conteneurs sur les proxmox.
