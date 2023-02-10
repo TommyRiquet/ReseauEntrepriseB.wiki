@@ -14,10 +14,10 @@ Nous avons pas sécurisé le mail étant donné que nous n'avons pas mit le serv
 
 Il existe plusieurs attaque possible qui peuvent arriver contre les serveurs mails. Voici les plus courantes :<br>
  
--	Phishing: est une forme de fraude en ligne où les attaquants cherchent à obtenir des informations sensibles telles que les mots de passe, les numéros de carte de crédit, les informations bancaires, etc. en se faisant passer pour une entreprise ou une organisation de confiance. Les attaquants peuvent envoyer des e-mails ou des messages textes malveillants, ou créer des sites web frauduleux qui ressemblent à des sites légitimes pour tromper les victimes en leur faisant saisir leurs informations personnelles.
--	Le SPAM: Le spam est un courrier indésirable, généralement envoyé en grande quantité, qui peut inclure des publicités, des offres commerciales, des escroqueries, des virus informatiques et autres contenus non sollicités. Il peut être envoyé par e-mail, messagerie instantanée, réseaux sociaux, ou tout autre moyen de communication en ligne.
--	Spoofing: Le spoofing est une technique utilisée pour faire croire à un utilisateur qu'il communique avec une source fiable, alors que cette source est en réalité une personne malveillante.
--	DDOS: est une forme d'attaque informatique visant à rendre un site web ou un service en ligne indisponible en surchargeant ses serveurs avec un trafic excessif
+-	**Phishing**: est une forme de fraude en ligne où les attaquants cherchent à obtenir des informations sensibles telles que les mots de passe, les numéros de carte de crédit, les informations bancaires, etc. en se faisant passer pour une entreprise ou une organisation de confiance. Les attaquants peuvent envoyer des e-mails ou des messages textes malveillants, ou créer des sites web frauduleux qui ressemblent à des sites légitimes pour tromper les victimes en leur faisant saisir leurs informations personnelles.
+-	**Le SPAM**: Le spam est un courrier indésirable, généralement envoyé en grande quantité, qui peut inclure des publicités, des offres commerciales, des escroqueries, des virus informatiques et autres contenus non sollicités. Il peut être envoyé par e-mail, messagerie instantanée, réseaux sociaux, ou tout autre moyen de communication en ligne.
+-	**Spoofing**: Le spoofing est une technique utilisée pour faire croire à un utilisateur qu'il communique avec une source fiable, alors que cette source est en réalité une personne malveillante.
+-	**DDOS**: est une forme d'attaque informatique visant à rendre un site web ou un service en ligne indisponible en surchargeant ses serveurs avec un trafic excessif
 
 
 ## Quelques moyen de contrer les risques :
@@ -34,7 +34,7 @@ Voici comment nous aurions fait pour contrer les mesures.
 
 -	Il faut d'abord installer et configurer SpamAssassin grâce à cette commande.<br>
 ```apt-get install spamassassin libmail-spf-query-perl```
--	Il y a deux fichier à configurer <br>
+-	Il y a deux fichiers à configurer <br>
 1. Le premier se trouve dans **/etc/spamassassin/local.cf**. Voici la configuration <br>
 ```
 # SpamAssassin Configuration
