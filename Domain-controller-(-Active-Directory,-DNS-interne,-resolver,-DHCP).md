@@ -127,6 +127,100 @@ Pour cela, on va dans la config du DNS (Manage->DNS). On fait un clic droit sur 
 ## Connecter un ordinateur à l'AD
 
 
+## Script d'automatisation de création d'utilisateurs
+
+<details>
+<summary>  <h2>Script Powershell </h2> </summary>
+
+```ps1
+
+#Dans le path des scripts : powershell ./addUsers.ps1 'C:\Scripts_et_csv_TP\csvScripts\addUsers.csv'
+
+# import du module Active Directory pour pouvoir lancer des commandes AD 
+Import-Module ActiveDirectory
+
+
+$users = Import-Csv -Path $args[0] -Header "username","firstname","lastname","password"
+
+ 
+# Boucle qui, pour chaque utilisateur défini dans le csv ....
+foreach($user in $users){
+
+    # On récupère les différentes données
+    $username = $user.username
+    $firstname = $user.firstname
+    $lastname = $user.lastname
+    $password = $user.password
+
+
+    # On vérifie s'il n'y a pas déjà un utilisateur existant avec ce nom
+    if(Get-ADUser -Filter {samAccountName -eq $username}){
+        Write-Host "Il existe déjà un utilisateur $username"
+    }
+
+    # Si aucun utilisateur avec ce nom d'utilisateur existe
+    else{
+        New-ADUser `
+            -Name "$lastname $firstname" `
+            -SamAccountName $username `
+            -GivenName $firstname `
+            -SurName $lastname `
+            -Enabled $true `
+            -DisplayName "$lastname $firstname" `
+            -Path "OU=utilisateurs, DC=l1-3, DC=lab" `
+            -AccountPassword (ConvertTo-SecureString $password -AsPlainText -Force) `
+            -PasswordNeverExpires $true `
+            -ChangePasswordAtLogon $false
+
+        Write-Host "L'utilisateur $username a été créé."
+
+    }
+}
+
+```
+
+</details> 
+
+Ce script va chercher des données concernant des utilisateurs dans un fichier .csv et il les utilisera pour créer de nouveaux utilisateurs dans l'AD. Dans ce script nous mettons dans le fichier .csv le nom d'utilisateur, le prénom, le nom de famille et le mot de passe utilisé pour se connecter au compte.
+
+On lance ce script dans l'invite de commande en indiquant le path du fichier .csv à utiliser en tant que paramètre : 
+```ms-dos
+powershell ./<PATH-SCRIPT> <PATH-CSV>
+```
+
+Déroulement du script : 
+1. On importe le module ``activedirectory`` pour pouvoir utiliser des commandes AD dans le script.
+2. On récupères les données dans le fichier .csv en utilisant ``Import-CSV``. On fourni son path via le premier (et seul) paramètre de la commande. On indique également les headers via le paramètre ``-Headers`` à utiliser pour repérer quelle donnée correspond à quoi. On stocke les données dans une variable ``$users``.
+3. On utilise une boucle "foreach" pour cibler les différents utilisateurs, présent dans ``$users``, à créer.
+4. On stocke les différentes données dans des variables pour pouvoir les réutiliser plus facilement plus tard.
+5. On vérifie si l'utilisateur qu'on veut créer n'existe pas déjà en vérifiant si un utilisateur possède déjà le nom d'utilisateur qu'on veut utiliser. On fait cela grâce à la commande ``Get-ADUser``. Cette commande nous permet de chercher un utilisateur dans l'active directory. On ajoute un filtre à la recherche pour récupérer l'utilisateur avec le même nom d'utilisateur : ``Get-ADUser -Filter {samAccountName -eq $username}``. Si un utilisateur avec ce samAccountName existe déjà, on n'en crée pas un nouveau (si on essayait, on aurait une erreur).
+    >_rem : le samAccountName d'un utilisateur AD est unique_
+6. Si aucun utilisateur n'existe avec ce samAccountName, on le crée avec la fonction ``New-ADUser``. On indique le nom du compte, prénom, nom de famille, samAccountName ainsi que : 
+- le DisplayName : Le nom du compte affiché sur l'écran de connexion.
+- le fait qu'il soit activé : ``ps1 -Enabled $true``
+- le fait que l'utilisateur ne devra pas modifier son mot de passe la première fois qu'il se connecte : ``ps1 -ChangePasswordAtLogon $false ``
+- le fait que le mot de passe n'expire pas : ``ps1 PasswordNeverExpires $true ``
+- l'endroit où doit être créé l'utilisateur : ``ps1 -Path "OU=utilisateurs, DC=l1-3, DC=lab" ``. Ici on crée l'utilisateur dans l'Organizational Unit "utilisateurs" dans le domaine "l1-3.lab".
+- le mot de passe qu'on convertit d'un String vers un SecureString : ``ps1  -AccountPassword (ConvertTo-SecureString $password -AsPlainText -Force) ``
+
+<details>
+<summary>  <h2>exemple de fichier .csv pour le script 1 </h2> </summary>
+
+```csv
+"jLeblanc","Juste","Leblanc","LePetitChevalDeManege123"
+"Doneux","Alexandre","Doneux","User123"
+"jFlemal","Jarod","Flemal","User123"
+"kKeurvels","Kevin","Keurvels","User123"
+
+```
+
+On définit une ligne par utilisateur qu'on veut créer. On indique dans l'ordre : le nom d'utilisateur qu'on veut utiliser, le prénom puis le nom de famille et ensuite le mot de passe.
+
+
+</details> 
+
+
+
 # DNS interne
 
 
