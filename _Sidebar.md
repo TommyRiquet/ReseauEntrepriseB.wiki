@@ -36,7 +36,10 @@
  * [[Web]]
  * [[API]]
  * [[DB]]
- * [[DNS]]
+ * [[DNS externe]]
+ * [[DNS interne]]
+ * [[AD]]
+ * [[DHCP]]
  * [[Mail]]
  * [[AD/DHCP]]
 
