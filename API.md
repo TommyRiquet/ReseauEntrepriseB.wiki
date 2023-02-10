@@ -30,10 +30,10 @@ Quelques avantages : <br>
 |Méthode | / | Paramètre |  Description | Return |
 | ------------- | ------------- | ------------- |------------- |------------- |
 | GET  | /formations | / | Récupérer toutes les formations  | [formations] |
-| GET  | /formations/ | Id |  Récupère une formation en fonction de son id | formation |
-| POST  | /formations/postFormations | Name  Title Content |  Créer une nouvelle formation dans la table formations | status |
+| GET  | /formations/ | -Id |  Récupère une formation en fonction de son id | formation |
+| POST  | /formations/postFormations | -Name  -Title -Content |  Créer une nouvelle formation dans la table formations | status |
 | GET  | /users/formerValidation  | / | Récupere les utilisateurs avec le rôle waiting  | [users] |
-| PUT | /updateFormer |Id| Attribue le rôle 'former' à un utilisateur  | status |
-| PUT | /updateStudent |Id| Attribue le rôle 'student' à un utilisateur   | status |
-| POST| /users/register|Name HashedPassword Mail Role| Inscrit un nouvel user dans la table users| status |
-| POST| /users/authentification|Name HashedPassword| Authentifie un user | status,Cookie(sessionId) |
+| PUT | /updateFormer |-Id| Attribue le rôle 'former' à un utilisateur  | status |
+| PUT | /updateStudent |-Id| Attribue le rôle 'student' à un utilisateur   | status |
+| POST| /users/register|-Name -HashedPassword -Mail -Role| Inscrit un nouvel user dans la table users| status |
+| POST| /users/authentification|-Name -HashedPassword| Authentifie un user | status,Cookie(sessionId) |
