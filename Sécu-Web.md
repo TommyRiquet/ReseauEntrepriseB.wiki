@@ -12,6 +12,9 @@ Lors de la connexion d’un utilisateur, on lui envoie l’UUID de session qui e
 
 Les formulaires en front encadre l’utilisateur sur les données qu’il doit saisir (type, taille, obligatoire, etc.). En back, on utilise Express-Validator pour les vérifier et s’assurer qu’ils ont été utilisés comme attendu. Dans le cas contraire, la requête est rejetée.
 
+Express validator est présent mais ne fonctionne pas, nous n'avons pas eu le temps de vérifier d'où venait le problème.
+![image](https://user-images.githubusercontent.com/74521922/218059579-d772b666-1b3d-4f0b-8a29-d90fe115fea2.png)
+
 ## Mot de passe
 	
 Les mots de passe n’ont pas de limitation de type de caractère, ont une taille comprise entre 8 et 64 charactères. Lors de l’authentification, on effectue une review du mot de passe pour guider l’utilisateur vers un résultat sécurisé. 
@@ -31,9 +34,6 @@ Afin de se protéger des attaques DOS, on a mis en place une limite de requêtes
 ## Injection SQL (not done)
 
 Pour lutter contre les injections, on a mis 2 choses en place. On utilise Express-Validator (_formulaire_) et des RegEx en back pour vérifier qu’il n’y a pas de caractères dangereux comme « \ ». S’il y a un problème, la requête est rejetée.
-
-Express validator est présent mais ne fonctionne pas, nous n'avons pas eu le temps de vérifier d'où venait le problème.
-![image](https://user-images.githubusercontent.com/74521922/218059579-d772b666-1b3d-4f0b-8a29-d90fe115fea2.png)
 
 
 ## CORS (not done)
