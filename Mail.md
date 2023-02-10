@@ -53,6 +53,29 @@ Il faut changer le ```ENABLE=0``` en ```ENABLE=1``` pour activier SpamAssassin.
 
 ## OpenDKIM
 
+-	Il faut installer OpenDKIM gràce à <br>
+```apt install opendkim```
+-	Pour le configurer il faut aller dans le fichier de configuration <br>
+```nano /etc/opendkim.conf```
+-	Il faut changer la ligne  <br>
+```Mode V``` par ```Mode sv``` pour dire que on va signer les emails sortants
+-	Il faut enlever les commandes à ses lignes : <br>
+```
+Key file
+KeyTable
+SigningTable
+ExternalIgnoreList
+InternalHosts
+
+```
+-	Ajouter à la fin du fichier, la ligne ```Domain l1-3.ephec-ti.be``` et ```RequireSafeKeys False```
+-	
+
+
+
+
+
+
 
 
 
