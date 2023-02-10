@@ -176,5 +176,58 @@ Il existe plusieurs façons de trouver et résoudre des problèmes de fonctionne
 
 À préciser que d'une manière générale, named vous indiquera d'où viens l'erreur lors du lancement avec la command `named -g`.
 
+# DNSSEC
+DNSSEC permet de sécuriser les échanges DNS en utilisant des signatures numériques basées sur un système de clé privée-publique. Protégeant ainsi l'intégrité des données et permet de vérifier que la source des données soit correcte. 
+
+1. Génération de la clé KSK 
+```bash
+dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE fr.brainwash-corp.org
+```
+
+2. Génération de la clé ZSK
+```bash
+dnssec-keygen -a RSASHA256 -b 2048 -n ZONE ca.brainwash-corp.org
+```
+
+3. Vérification des permissions sur les clés privées .private (`chmod 600`)
+```bash
+ls -la /etc/bind/keys
+```
+
+4. Importer les clés dans le fichier de zone
+Dans le fichier de la zone fr.brainwash-corp.org (`cd /etc/bind/fr_zone`), ajouté ceci en dessous du champ SOA
+```bash
+$INCLUDE "/etc/bind/keys/Kmfr.brainwash-corp.org+008+15349.key" ;
+$INCLUDE "/etc/bind/keys/Kmfr.brainwash-corp.org.+008+32361.key" ;
+```
+
+5. Signer le fichier de zone
+Rendez-vous dans le dossier contenant les clés (`cd /etc/bind/keys`) et tapez ceci pour créer un nouveau fichier de zone signé
+```bash
+dnssec-signzone -e20170320030000 -t -g -k Kmfr.brainwash-corp.org.+008+15349.key -o fr.brainwash-corp.org ../fr_zone Kmfr.brainwash-corp.org.+008+32361.key
+```
+
+6. Modification du fichier de zone et dernière vérification
+
+* Dans le fichier named.conf (`/etc/bind/named.conf`), dans `zone "fr.brainwash-corp.org" `, remplacer le ligne `file "/etc/bind/fr_zone"` par ` file "/etc/bind/fr_zone.signed"`  
+
+* Vérifier également que `option` contient bien ceci 
+```bash
+dnssec-enable yes;
+dnssec-validation yes;
+dnssec-lookaside auto;
+```
+7. Recommencer pour la zone ca.brainwash-corp.org
+
+8. Redémarrer le service bind 
+```bash 
+systemctl restart bind9.service
+```
+
+9. Tester le fonctionnement du DNS
+```
+dig fr.brainwash-corp.org
+dig ca.brainwash-corp.org
+```
 
 
