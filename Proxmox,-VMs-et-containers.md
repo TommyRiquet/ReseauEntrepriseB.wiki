@@ -1,4 +1,33 @@
 # Proxmox
+## Installation physique de proxmox :
+
+Les 2 servers Proxmox sont configurés de la meme façon, nous n'allons donc spécifier qu'une seule configuration.
+
+## Configuration du server : 
+
+L'OS est installé sur 2 disques en RAID1 pour assurer une redondance en cas de panne.
+
+4 autres disques servent pour le stockage et sont configurés en RAID5 
+
+un nouvel utilisateur a ete créé dans le BIOS avec le identifiants suivants : 
+
+username: GroupeB
+
+password: BrainWash
+
+## Shéma logique : 
+
+![PVE](https://user-images.githubusercontent.com/64018210/218048884-00f26ff7-7148-4da0-a15d-397f5eea0fd7.png)
+
+
+## Explication du shéma : 
+
+Le port de management est sur VMBR0 qui est mapé sur ENO1 et permet d'acceder a l'interface de gestion de proxmox sur l'IP 10.0.101.2
+
+Le port ENO2/VMBR1 connecte le edge router au premier firewall pfSense 
+
+Le port ENO3/VMBR2 fait passer toutes les Vlans de la zone User vers le switch 
+
 
 # VM Zones
 
