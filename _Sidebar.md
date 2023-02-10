@@ -46,7 +46,7 @@
  * [RGPD](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#rgpd)
  * [[Sécu Web]]
  * [Relais SMTP](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#relais-smtp)
- * [Reverse Proxy](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#reverse-proxy)
+ * [[Reverse Proxy]]
  * [SNMP](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/S%C3%A9curit%C3%A9#snmp)
 
 # [9. Réunions et prises de notes diverses](https://github.com/TommyRiquet/ReseauEntrepriseB/wiki/R%C3%A9unions-et-prises-de-notes-diverses)
