@@ -122,9 +122,24 @@ Pour cela, on va dans la config du DNS (Manage->DNS). On fait un clic droit sur 
 # Active Directory
 
 ## Gestion de l'AD avec la console ADUC
+### Ajouter un utilisateur
+On va dans Tools->Active Directory Users and Computers et on clique sur Create an user  
+![image](https://user-images.githubusercontent.com/93135833/218057446-0389940c-0887-4681-ab6c-ba09998a5840.png)  
+On note différentes informations.  
+![image](https://user-images.githubusercontent.com/93135833/218058276-cca5f39f-8954-4f3d-8302-cdaab02d1eaf.png)  
+![image](https://user-images.githubusercontent.com/93135833/218058331-06599bf8-3246-4dac-b24c-80ddd71157de.png)  
+### Ajouter un groupe 
+On clique sur Create a group.  
+![image](https://user-images.githubusercontent.com/93135833/218058738-6d2cfbd7-d7b6-40b5-80f2-ed082195f370.png)  
+### Pour ajouter un utilisateur à un groupe  
+On fait un clic droit sur un utilisateur et on fait **Add to a group**.  
+![image](https://user-images.githubusercontent.com/93135833/218059074-479d65dc-5849-43fd-b3cb-9d4137dddf43.png)  
 
 
-## Connecter un ordinateur à l'AD
+
+
+
+
 
 
 ## Script d'automatisation de création d'utilisateurs
