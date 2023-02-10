@@ -37,7 +37,7 @@
  * [[API]]
  * [[DB]]
  * [[DNS externe]]
- * [[AD]]
+ * [[Domain controller ( Active Directory, DNS interne, resolver, DHCP)]]
  * [[Mail]]
  * [[SNMP]]
 
