@@ -97,6 +97,38 @@ non_smtpd_milters = $smtpd_milters milter_default_action = accept
 -	Ainsi que postfix <br>
 ```service postfix restart```
 
+## SPF
+
+Pour activer SPF, on peut ajouter tout simplement au fichier de zone, la ligne suivante: <br>
+```brainwash-corp.org   IN      TXT     "v=spf1 include:mail.brainwash-corp.org ip4:176.96.231.161 -all" ```<br> 
+Cela active SPF pour la zone brainwash-corp.org.
+
+## DMARK
+
+Pour activer DMARK, on peut ajouter tout simplement au fichier de zone, la ligne suivante:
+ ```_dmarc  IN      TXT     "v=DMARC1; p=reject;"```
+Cela active DMARK pour la zone brainwash-corp.org. À noter que le paramètre p sert à dire, dans ce cas-ci, que les e-mails frauduleux vont être rejetés.
+
+## TLS
+-	Pour configurer TLS, il faut générer la clé et le certificat. D'abord aller dans le dossier postfix.<br>
+```cd /etc/postfix```
+-	Il faut taper cette commande <br>
+```openssl req -nodes -new -x509 -keyout dsfc.key -out dsfc.crt```
+- 	Il faut aller dans le fichier de configuration de postfix <br>
+```nano /etc/postfix/main.cf```
+- 	Et y ajouter ces directives <br>
+```
+smtpd_use_tls = yes
+smtpd_tls_key_file = /etc/postfix/dsfc.key
+smtpd_tls_cert_file = /etc/postfix/dsfc.crt
+smtpd_tls_ask_ccert = yes
+smtpd_tls_req_ccert = yes
+smtpd_tls_security_level = encrypt
+smtpd_tls_auth_only = yes
+smtpd_tls_ccert_verifydepth = 1
+smtpd_tls_session_cache_database = btree:/var/lib/postfix/smtpd_scache
+smtpd_tls_session_cache_timeout = 86400
+```
 
 
 
