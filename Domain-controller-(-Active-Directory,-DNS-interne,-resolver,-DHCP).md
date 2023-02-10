@@ -92,10 +92,30 @@ accéder aux Properties de la connexion Ethernet :
 
 ## Configuration du Domain Controller sur le Windows Server
 
-...
+Après l'installation du serveur Windows, nous devons configurer le contrôleur de domaine. Pour ce faire, depuis l'application "Server Manager", cliquez sur "Manage" > "Add Roles And Features". Dans notre cas, sélectionnez la première option car nous voulons un "Domain Controller". Dans les server rôles, choisissez les différents services que nous voulons mettre en place : 
+- Active Directory Domain Services
+- DHCP server
+- DNS server
+
+Pour Active Directory et DNS une fenêtre va s'ouvrir, cochez la case qui inclue les outils de management, ceux-ci nous permettront de plus facilement gérer le serveur DNS. Après avoir coché les différents services appuyez sur "next".
+
+Il faut ensuite promouvoir le serveur en tant que domain controller, cliquez sur le drapeaux jaunes et sur "Promote server to domain controller".
+
+
+
+[/!\ captures]
+
+
+[Ajout de la foret]
+
 
 
 # Active Directory
+
+## Gestion de l'AD avec la console ADUC
+
+
+## Connecter un ordinateur à l'AD
 
 
 # DNS interne
