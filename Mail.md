@@ -5,6 +5,28 @@ Pour notre réseau d'entreprise, nous devions mettre en place différents besoin
 2. Toutes les boîtes aux lettres des utilisateurs doivent être configurée.
 3. Des listes de distribution pour chaque groupe d’employés et pour la direction (des listes de contact pour chaque groupe et une liste de contact réservée à la direction).
 
+# Eléments techniques
+
+- Implémenter un serveur POP et IMAP
+- Implémenter un serveur SMTP
+- Configurer le firewall pour qu'il redirige l'accès aux mails vers le serveur mail
+
+Par manque de temps, nous n'avons pas mis en place le service mail dans notre réseau d'entreprise. Pour cela, plusieurs solutions étaient possibles.
+
+# Solutions
+
+## Postfix
+Postfix est un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques. Postfix a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail. Il est le serveur de courriel par défaut dans plusieurs systèmes de type UNIX, comme Mac OS X, NetBSD3, diverses distributions GNU/Linux, … . Postfix permet d'éviter bon nombre de spams sans même devoir scanner les contenus de message.
+
+## SurgeMail
+SurgeMail est un serveur de messagerie de classe entreprise complet avec une messagerie intégrée basée sur le Web, une administration des comptes et du serveur basée sur le Web. SurgeMail dispose de nombreuses fonctionnalités pour les systèmes à haute fiabilité, telles que la gestion de spams, la mise en miroir intégrée du serveur (=processus par lequel une réplique exacte d'un serveur est créée en permanence au moment de l'exécution) et la prise en charge des configurations cluster et proxy, le stockage du courrier basé sur NFS, etc.
+
+## Agixen
+Axigen est un serveur de messagerie complet, doté d’un support technique qui offre vitesse, sécurité et fiabilité. Son système de stockage intelligent et à sécurité intégrée permet d'éviter toute interruption de service ou perte de données. Il assure une migration automatique à partir de n'importe quel serveur de messagerie tiers et permet d'élaborer des solutions plus performantes et plus attrayantes. Les principaux services comprennent SMTP, IMAP ou POP3, serveur de liste, WebMail localisé dans plus de 20 langues, interface mobile Web Mail, journalisation ou rapports avancés, administration centralisée WEB ou CLI. Axigen est recommandé pour les petites entreprises, les projets d'intégration ou les environnements de test.
+
+
+
+
 
 # Sécurisation du service Mail
 
@@ -130,7 +152,13 @@ smtpd_tls_session_cache_database = btree:/var/lib/postfix/smtpd_scache
 smtpd_tls_session_cache_timeout = 86400
 ```
 
-
+# Sources
+https://fr.wikipedia.org/wiki/Postfix
+https://surgemail.com/
+https://www.techopedia.com/definition/1156/server-mirroring
+https://netwinsite.com/surgemail/integrated.htm
+https://download.cnet.com/Axigen-Mail-Server/3000-2369_4-10879853.html
+https://www.axigen.com/mail-server/free/#free-mail-server
 
 
 
