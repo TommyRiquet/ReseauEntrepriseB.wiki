@@ -130,7 +130,7 @@ Pour cela, on va dans la config du DNS (Manage->DNS). On fait un clic droit sur 
 ## Script d'automatisation de création d'utilisateurs
 
 <details>
-<summary>  <h3>Script Powershell </h3> </summary>
+<summary>  <h3> 📁 Script Powershell </h3> </summary>
 
 ```ps1
 
@@ -204,7 +204,7 @@ Déroulement du script :
 - le mot de passe qu'on convertit d'un String vers un SecureString : ``ps1  -AccountPassword (ConvertTo-SecureString $password -AsPlainText -Force) ``
 
 <details>
-<summary>  <h3>exemple de fichier .csv pour le script 1 </h3> </summary>
+<summary>  <h3> 📁 exemple de fichier .csv pour le script 1 </h3> </summary>
 
 ```csv
 "jLeblanc","Juste","Leblanc","LePetitChevalDeManege123"
