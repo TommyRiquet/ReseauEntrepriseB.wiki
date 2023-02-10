@@ -1,16 +1,24 @@
-# US et fonctionnalités
+# Backlog 
 
-## 1) En tant qu'utilisateur non enregistré, j'aimerais pouvoir me créer un compte étudiant.
-
+<details>
+<summary>
+<h3>1) Création de comptes étudiant</h3>
+</summary>
+US : En tant qu'utilisateur non enregistré, j'aimerais pouvoir me créer un compte étudiant. 
 Fonctionnalité qui fournit un formulaire avec une adresse email, un pseudo et un mot de passe. Après cela l'utilisateur appuie sur le bouton submit et sera redirigé vers la page d'accueil.
 
 ### Critères d'acceptation
 
 - [ ] l'utilisateur a bien accès à la bibliothèque après inscription.
 - [ ] l'utilisateur non enregistré arrive sur une page connexion/inscription en premier lorsqu'il accède au site.
+</details>
 
-## 2) En tant qu'utilisateur non enregistré, j'aimerais me créer un compte formateur.
+<details>
+<summary>
+<h3>2) Création de compte formateur </h3>
+</summary>
 
+US : En tant qu'utilisateur non enregistré, j'aimerais me créer un compte formateur. 
 Fonctionnalité similaire à la fonctionnalité 1, il faudra en plus préciser via une checkbox si l'utilisateur désire bénéficier du statut de formateur à faire valider par l'admin.
 
 ### Critères d'acceptation
@@ -18,9 +26,14 @@ Fonctionnalité similaire à la fonctionnalité 1, il faudra en plus préciser v
 - [ ] L'utilisateur après avoir cliqué sur le bouton submit est renvoyé sur une page "en attente de validation" en attendant la validation de l'admin. 
 - [ ] Une fois que l'administrateur a validé l'inscription, l'utilisateur est redirigé vers la page d'accueil.
 
+</details>
 
-## 3) En tant qu'administrateur j'aimerais valider un compte formateur.
+<details>
+<summary>
+<h3>3) Confirmation de compte formateur </h3>
+</summary>
 
+US : En tant qu'administrateur j'aimerais valider un compte formateur.
 Fonctionnalité qui permet à l'administrateur de valider l'inscription d'un formateur (lorsqu'un utilisateur s'inscrit en cochant la checkbox "formateur"). Il aura accès à une page "formateur en demande" avec le nom et le mail ainsi qu'un bouton de validation.
 
 ### Critère d'acceptation
@@ -28,8 +41,14 @@ Fonctionnalité qui permet à l'administrateur de valider l'inscription d'un for
 - L'administrateur est prévenu (par mail) lorsque un formateur souhaite se créer un compte (il voit quelle est l'adresse mail de ce formateur et détermine si il est bien légitime).
 - Grâce à un bouton "valider l'inscription", il peut valider l'inscription de ce formateur et ce dernier disposera donc d'un compte formateur.
 
-## 4) En tant qu'utilisateur(étudiant, formateur, administrateur) j'aimerais me connecter à mon compte.
+</details>
 
+<details>
+<summary>
+<h3> 4) Connection des comptes </h3>
+</summary>
+
+US : En tant qu'utilisateur(étudiant, formateur, administrateur) j'aimerais me connecter à mon compte.
 Fonctionnalité qui permet à un utilisateur inscrit d'accéder à une page et d'entrer son pseudo et son mot de passe afin d'avoir accès à la page bibliothèque.
 
 ### critère d'acceptation
@@ -39,9 +58,14 @@ Fonctionnalité qui permet à un utilisateur inscrit d'accéder à une page et d
 - [ ] Si le pseudo n'existe pas dans la DB, un message d'alerte est envoyé "cet utilisateur n'existe pas".
 - [ ] Si le mot de passe est incorrect, un message d'alerte est envoyé "mot de passe incorrect".
 - [ ] Une fois le bouton "submit" cliqué, l'utilisateur est redirigé vers la page "bibliothèque". 
+</details>
 
-## 5) En tant qu'utilisateur (étudiant, formateur, administrateur) j'aimerais accéder à l'ensemble des créations des autres utilisateurs via une bibliothèque.
+<details>
+<summary>
+<h3> 5) Affichage des formations</h3>
+</summary>
 
+US : En tant qu'utilisateur (étudiant, formateur, administrateur) j'aimerais accéder à l'ensemble des créations des autres utilisateurs via une bibliothèque. 
 Fonctionnalité qui consiste en une page contenant tous les documents créés par les formateurs. Chacune de ces création identifie son créateur et le titre . En cliquant sur un titre il aura accès au document.
 
 ### Critère d'acceptation
@@ -49,31 +73,43 @@ Fonctionnalité qui consiste en une page contenant tous les documents créés pa
 - [ ] L'utilisateur doit être redirigé vers cette page après s'être connecté.
 - [ ] L'utilisateur peut également accéder à cette page
 
-## 6) En tant que formateur et administrateur, j'aimerais pouvoir poster un(des) écrit(s) afin de compléter la bibliothèque du site accessible aux autres utilisateurs.
+</details>
 
-Cette fonctionnalité permet à un formateur/administrateur d'ajouter un "livre" à une bibliothèque (sur la page bibliothèque). Une fois l'outil de création ouvert, il pourra ajouter un titre, et écrire le contenu avant de le valider via un bouton submit.
+<details>
+<summary>
+<h3>6) Création d'une formation </h3>
+</summary>
+
+US : En tant que formateur et administrateur, j'aimerais pouvoir poster un(des) écrit(s) afin de compléter la bibliothèque du site accessible aux autres utilisateurs.
+Cette fonctionnalité permet à un formateur/administrateur d'ajouter une formation à une bibliothèque (sur la page bibliothèque). Une fois l'outil de création ouvert, il pourra ajouter un titre, et écrire le contenu avant de le valider via un bouton submit.
 
 ### Critères d'acceptation
 
 - [ ] Une fois le bouton submit appuyé l'utilisateur est renvoyé à la page d'accueil et il peut bien consulter son œuvre à partir de la bibliothèque.
 - [ ] Une fois le bouton "ajout" a été sélectionné, j'ai bien accès à une page avec 2 champs, un pour le titre et un autre pour le texte ainsi qu'un bouton submit.
+</details>
 
-## 7) En tant qu'utilisateur, j'aimerais pouvoir revenir sur la page d'accueil (bibliothèque) une fois ma consultation finie.
+<details>
+<summary>
+ <h3>7) Redirection page d'accueil </h3>
+</summary>
 
+US : En tant qu'utilisateur, j'aimerais pouvoir revenir sur la page d'accueil (bibliothèque) une fois ma consultation finie. 
 Cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une page de formation afin de finir la consultation.
 
 ### Critères d'acceptation
 
 - [ ] Une fois le bouton cliqué, je reviens bien sur la page d'accueil.
+</details>
 
 # Choix de développement
 
 ## Répartition et choix de déploiement 
 
-Nous avons déployé le site sur 2 containers différents. Le Frontend et le Backend se trouvent sur une machine France sous l'IPV4 "10.0.110.3".   
+Nous avons déployé le site sur 2 containers différents. Le Frontend et le Backend se trouvent sur une machine France sous l'IPV4 "10.0.110.5".   
 Nous les avons par contre séparées en 2 containers différents et ce qui les différencie est le port exposé. Le backend communique sur le port 3001 et le frontend utilise les ports 80 et 443. 
 
-La base de données est déployée sur un container dans une autre machine par soucis de sécurité. Elle est placée dans une DMZ séparée mais pas complètement isolée car elle réalise des sauts indirects vers l'extérieur via le backend. L'adresse IPv4 de cette machine est 10.0.140.1 et communique par le port 5432 (car nous utilisons PostgreSQL). Nous avons créé une image dockerfile qui permettra de configurer le container avec le script situé dans le fichier DB.
+La base de données est déployée sur un container dans une autre machine par soucis de sécurité. Elle est placée dans une DMZ séparée mais pas complètement isolée car elle réalise des sauts indirects vers l'extérieur via le backend. L'adresse IPv4 de cette machine est 10.0.140.1 et communique par le port 5432 (car nous utilisons PostgreSQL). Nous avons créé un fichier Dockerfile qui permettra de configurer le container avec le script situé dans le fichier DB.
 
 ## Technologies utilisées
 
