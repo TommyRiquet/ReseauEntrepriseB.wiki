@@ -20,7 +20,6 @@ Cette requête utilise la méthode GET et ne demande aucun paramètres pour êtr
 Elle fait un "SELECT *" dans la table "users".
 
 
-
 * /users/authentification
 
 Cette requête utilise la méthode GET. Elle récupere le nom utilisateur et le mot de passe
@@ -59,3 +58,19 @@ défini son role comme "former" sauf si son role actuel est admin, dans quel cas
 
 
 * /formations
+
+Cette requête utilise la méthode GET et ne demande aucun paramètres pour être appelée.
+Elle fait un "SELECT *" dans la table "formations".
+
+
+* /formations/:id
+
+Cette requête utilise la méthode GET. Elle nécéssite l'id de la formation pour être appelée.
+Elle fait un "SELECT *" dans la table "formations" pour celle qui a l'id recherché.
+
+
+* /formations/postFormations
+
+Cette requête utilise la méthode POST. Elle nécéssite le nom du formateur ainsi que le titre et le contenu
+de la formation pour créer une nouvelle formation dans le tableau 'formations'. Au moment de la création, une
+id est générée automatiquement (serial).
