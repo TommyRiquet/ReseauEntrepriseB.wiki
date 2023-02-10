@@ -5,11 +5,11 @@
 
 C’est une base de données relationnelle orientée objet, open source. Il est capable de s’occuper en toute sécurité des charges de travail de données les plus complexes. Il accepte une plus grande variété de types de données et se concentre plus sur la priorité à la conformité ainsi qu’à l’extensibilité SQL.
 
-##Schéma de la DB 
+## Schéma de la DB 
 
 ### diagramme de classe 
 
-![image](https://user-images.githubusercontent.com/73338107/218062398-21719e21-5e29-459a-996c-cd3ebfc6f603.png)
+![Diagramme sans nom drawio (1)](https://user-images.githubusercontent.com/71312500/218074772-c9c264cb-3341-4980-a5dc-1f8a6289d9cb.png)
 
 - un user possède un ID unique Primary Key, un NAME unique, un MAIL, un PASSWORD et un STATUT qui varie entre admin, étudiant et formateur valider ou en attente.
 - la formation possède un ID unique Primary Key, un NAME unique Foreign Key vers le NAME de user, un TITRE, et un TEXTE.
