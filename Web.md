@@ -1,4 +1,4 @@
-# Backlog 
+## Backlog 
 
 <details>
 <summary>
@@ -102,9 +102,8 @@ Cette fonctionnalité offre un bouton "revenir à la page d'accueil" sur une pag
 - [ ] Une fois le bouton cliqué, je reviens bien sur la page d'accueil.
 </details>
 
-# Choix de développement
 
-## Répartition et choix de déploiement 
+## Déploiement 
 
 Nous avons déployé le site sur 2 containers différents. Le Frontend et le Backend se trouvent sur une machine France sous l'IPV4 "10.0.110.5".   
 Nous les avons par contre séparées en 2 containers différents et ce qui les différencie est le port exposé. Le backend communique sur le port 3001 et le frontend utilise les ports 80 et 443. 
