@@ -50,5 +50,12 @@ Dans un premier temps, nous allons sur pfsense dans la partie interface Vlans. D
 
 ![image](https://user-images.githubusercontent.com/71373028/218042135-0016c872-6ea0-4f16-b789-8e1ac131c2e1.png)
 
+###Configuration des interface
+Ensuite, nous devons associer ces Vlans à des interfaces logiques du firewall. Pour ça, dans Interface Assignments, nous ajoutons une interface pour toutes les Vlan que nous avons créée avant. Nous les modifierions après pour leur donner des IP et les ouvrir pour la communication. Une fois qu'on est dans une interface, on commence par l'activer pour ensuite lui donner une description. Pour donner une adresse ip V4, on la définie en tant que statique V4 et on lui donne l'adresse décidée qui sera la gateway de la Vlan ainsi que son mask.
+
+![image](https://user-images.githubusercontent.com/71373028/218055834-9e555e43-ddf5-4600-8f08-482ef99c6885.png)
+![image](https://user-images.githubusercontent.com/71373028/218055844-dc238590-dade-439b-b2ca-5da02f0df9eb.png)
+![image](https://user-images.githubusercontent.com/71373028/218055855-02d77fb3-8c95-4a70-8112-45b14d469275.png)
+
 
 # Containers
