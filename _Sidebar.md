@@ -37,9 +37,7 @@
  * [[API]]
  * [[DB]]
  * [[DNS externe]]
- * [[DNS interne]]
  * [[AD]]
- * [[DHCP]]
  * [[Mail]]
  * [[SNMP]]
 
