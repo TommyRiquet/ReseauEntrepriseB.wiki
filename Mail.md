@@ -24,8 +24,12 @@ SurgeMail est un serveur de messagerie de classe entreprise complet avec une mes
 ## Agixen
 Axigen est un serveur de messagerie complet, doté d’un support technique qui offre vitesse, sécurité et fiabilité. Son système de stockage intelligent et à sécurité intégrée permet d'éviter toute interruption de service ou perte de données. Il assure une migration automatique à partir de n'importe quel serveur de messagerie tiers et permet d'élaborer des solutions plus performantes et plus attrayantes. Les principaux services comprennent SMTP, IMAP ou POP3, serveur de liste, WebMail localisé dans plus de 20 langues, interface mobile Web Mail, journalisation ou rapports avancés, administration centralisée WEB ou CLI. Axigen est recommandé pour les petites entreprises, les projets d'intégration ou les environnements de test.
 
-
-
+|  | Postfix | SurgeMail| Agixen|
+| ------------- | ------------- | ------------- | ------------- |
+| OS | Linux | Linux, Windows | Linux, Windows |
+| SMTP | oui | oui | oui |
+| Support/Documentation | Assez complète | Très complète | Un peu faible |
+| Plus adapté pour | / | Grosse entreprise | Petit projet, petite entreprise |
 
 
 # Sécurisation du service Mail
