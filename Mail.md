@@ -68,8 +68,18 @@ ExternalIgnoreList
 InternalHosts
 
 ```
--	Ajouter à la fin du fichier, la ligne ```Domain l1-3.ephec-ti.be``` et ```RequireSafeKeys False```
--	
+-	Ajouter à la fin du fichier, la ligne ```Domain brainwash-corp.org``` et ```RequireSafeKeys False```
+-	Configuer le fichier avec la table des signatures <br>
+```nano /etc/opendkim/SigningTable```
+-	Il faut indiquer à OpenDKIM qu'il doit signer les reqûêtes de notre domaine <br>
+```*@brainwash-corp.org default._domainkey.brainwash-corp.org```
+-	Sauvegarder le fichier
+-	Il faut editer le fichier qiu contient les hôtes du réseau qui sont des hôtes trusted <br>
+```nano /etc/opendkim/TrustedHosts```
+-	Ajouter la ligne ```*brainwash-corp.org``` pour autoriser toues les adresses email contenue dans ce domaine.
+
+
+
 
 
 
