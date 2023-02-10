@@ -111,14 +111,6 @@ On a été dans Add Roles and Features et on a installer l'AD. Le DNS s'installe
 On a créé une nouvelle fôret et on a mit un domain brainwash.local
 
 
-
-
-## Ajouter un hôte dans le DNS interne
-Pour cela, on va dans la config du DNS (Manage->DNS). On fait un clic droit sur le nom du domaine et on ajout un hôte.
-![image](https://user-images.githubusercontent.com/93135833/218052190-a0d76649-d393-4bd5-a7eb-3af605e597d4.png)   
-![image](https://user-images.githubusercontent.com/93135833/218052234-fcfa9fe9-56f1-4a6b-99a3-2ef5fb624b94.png)  
-
-
 # Active Directory
 
 ## Gestion de l'AD avec la console ADUC
@@ -269,11 +261,7 @@ Terminez ensuite la configuration. Vous pourrez voir dans la liste des taches d�
 
 
 # DNS interne
-
-
-
-# Resolver
-
-
-
-# DHCP
+## Ajouter un hôte dans le DNS interne
+Pour cela, on va dans la config du DNS (Manage->DNS). On fait un clic droit sur le nom du domaine et on ajout un hôte.
+![image](https://user-images.githubusercontent.com/93135833/218052190-a0d76649-d393-4bd5-a7eb-3af605e597d4.png)   
+![image](https://user-images.githubusercontent.com/93135833/218052234-fcfa9fe9-56f1-4a6b-99a3-2ef5fb624b94.png)  
