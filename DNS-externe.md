@@ -195,7 +195,7 @@ ls -la /etc/bind/keys
 ```
 
 4. Importer les clés dans le fichier de zone
-Dans le fichier de la zone fr.brainwash-corp.org (`cd /etc/bind/fr_zone`), ajouté ceci en dessous du champ SOA
+Dans le fichier de la zone fr.brainwash-corp.org (`cd /etc/bind/db.fr.brainwash-corp.org`), ajouté ceci en dessous du champ SOA
 ```bash
 $INCLUDE "/etc/bind/keys/Kmfr.brainwash-corp.org+008+15349.key" ;
 $INCLUDE "/etc/bind/keys/Kmfr.brainwash-corp.org.+008+32361.key" ;
@@ -204,12 +204,12 @@ $INCLUDE "/etc/bind/keys/Kmfr.brainwash-corp.org.+008+32361.key" ;
 5. Signer le fichier de zone
 Rendez-vous dans le dossier contenant les clés (`cd /etc/bind/keys`) et tapez ceci pour créer un nouveau fichier de zone signé
 ```bash
-dnssec-signzone -e20170320030000 -t -g -k Kmfr.brainwash-corp.org.+008+15349.key -o fr.brainwash-corp.org ../fr_zone Kmfr.brainwash-corp.org.+008+32361.key
+dnssec-signzone -e20170320030000 -t -g -k Kmfr.brainwash-corp.org.+008+15349.key -o fr.brainwash-corp.org ../db.fr.brainwash-corp.org Kmfr.brainwash-corp.org.+008+32361.key
 ```
 
 6. Modification du fichier de zone et dernière vérification
 
-* Dans le fichier named.conf (`/etc/bind/named.conf`), dans `zone "fr.brainwash-corp.org" `, remplacer le ligne `file "/etc/bind/fr_zone"` par ` file "/etc/bind/fr_zone.signed"`  
+* Dans le fichier named.conf (`/etc/bind/named.conf`), dans `zone "fr.brainwash-corp.org" `, remplacer le ligne `file "/etc/bind/db.fr.brainwash-corp.org"` par ` file "/etc/bind/db.fr.brainwash-corp.org.signed"`  
 
 * Vérifier également que `option` contient bien ceci 
 ```bash
