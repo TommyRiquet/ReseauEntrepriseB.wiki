@@ -69,10 +69,9 @@ Cette étape est très importante et peut poser de gros problèmes si pas fait c
 ![image](https://user-images.githubusercontent.com/93135833/204388155-b8fdae71-7063-4839-99fc-4caff484f8b8.png)
 
 5) Introduire l'adresse IP en respectant le document d'adressage qui nous a été fourni.
-6) Mettre comme passerelle par défaut 10.128.3.1.
-7) Mettre comme premier choix de serveur DNS l'adresse localhost (127.0.0.1). On fait ça car l'AD servira de DNS pour le domaine qu'il gère.
-
-![image](https://user-images.githubusercontent.com/93135833/204388262-52fc4484-665f-4e95-b98c-a6525604beaa.png) 
+6) Mettre comme passerelle par défaut 10.0.120.254.
+7) Mettre comme premier choix de serveur DNS l'adresse localhost (1.1.1.1). On fait ça car l'AD servira de DNS pour le domaine qu'il gère.![image]https://user-images.githubusercontent.com/93135833/218051641-5f3ec5fe-3330-4f36-a68e-3f5832b68a69.png)
+ 
 
 <details>
 <summary>  <h1>📷</h1> </summary>
@@ -107,7 +106,17 @@ Il faut ensuite promouvoir le serveur en tant que domain controller, cliquez sur
 
 
 [Ajout de la foret]
+## Installation de l'AD
+On a été dans Add Roles and Features et on a installer l'AD. Le DNS s'installera en même temps.
+On a créé une nouvelle fôret et on a mit un domain brainwash.local
 
+
+
+
+## Ajouter un hôte dans le DNS interne
+Pour cela, on va dans la config du DNS (Manage->DNS). On fait un clic droit sur le nom du domaine et on ajout un hôte.
+![image](https://user-images.githubusercontent.com/93135833/218052190-a0d76649-d393-4bd5-a7eb-3af605e597d4.png)   
+![image](https://user-images.githubusercontent.com/93135833/218052234-fcfa9fe9-56f1-4a6b-99a3-2ef5fb624b94.png)  
 
 
 # Active Directory
