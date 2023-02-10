@@ -78,6 +78,7 @@ Ensuite, nous aurions pu aller sur l'adresse 10.0.220.3 pour configurer les mach
 On aurait de ce fait du créer un user admin de libreNMS, ensuite nous aurions eu la possibilité de se rendre dans l'onglet "device" pour ajouter un device à monitorer  
 
 <details><summary>Image</summary>
+
 ![image](https://user-images.githubusercontent.com/71380249/218058047-d6f42067-dc1d-434d-b0db-d7f7a10a0dbf.png)
 
 _[Source](https://github.com/burgersnake11/Administration-des-reseaux/wiki/Documentation-labo-6-:-SNMP-et-LibreNMS#ajoutez-lh%C3%B4te-1000201-comme-h%C3%B4te-monitor%C3%A9)_
@@ -86,6 +87,7 @@ _[Source](https://github.com/burgersnake11/Administration-des-reseaux/wiki/Docum
 Cela nous aurait permis de configurer des alertes pour ce même device, comme par exemple l'utilisation de son CPU trop élevée. Pour ce faire, nous aurions dû aller dans l'onglet "alerts" et ensuite cliquer sur "alert rules"
 
 <details><summary>Image</summary>
+
 ![image](https://user-images.githubusercontent.com/71380249/218058652-11656f1d-426b-4f0e-bac0-11dd23e8f619.png)
 
 _[Source](https://github.com/burgersnake11/Administration-des-reseaux/wiki/Documentation-labo-6-:-SNMP-et-LibreNMS#configurez-une-alerte)_
