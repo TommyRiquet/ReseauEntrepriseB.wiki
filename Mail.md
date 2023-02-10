@@ -11,7 +11,7 @@ Pour notre réseau d'entreprise, nous devions mettre en place différents besoin
 - Implémenter un serveur SMTP
 - Configurer le firewall pour qu'il redirige l'accès aux mails vers le serveur mail
 
-Par manque de temps, nous n'avons pas mis en place le service mail dans notre réseau d'entreprise. Pour cela, plusieurs solutions étaient possibles.
+Par manque de temps, nous n'avons pas mis en place le service mail dans notre réseau d'entreprise étant donné qu'il n'était pas dans les tâches importantes que nous avions décidées. Pour cela, plusieurs solutions étaient possibles.
 
 # Solutions envisageables
 
