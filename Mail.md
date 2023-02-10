@@ -13,7 +13,7 @@ Pour notre réseau d'entreprise, nous devions mettre en place différents besoin
 
 Par manque de temps, nous n'avons pas mis en place le service mail dans notre réseau d'entreprise. Pour cela, plusieurs solutions étaient possibles.
 
-# Solutions
+# Solutions envisageables
 
 ## Postfix
 Postfix est un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques. Postfix a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que Sendmail. Il est le serveur de courriel par défaut dans plusieurs systèmes de type UNIX, comme Mac OS X, NetBSD3, diverses distributions GNU/Linux, … . Postfix permet d'éviter bon nombre de spams sans même devoir scanner les contenus de message.
