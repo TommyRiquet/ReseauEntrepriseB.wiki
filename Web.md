@@ -45,13 +45,13 @@ Fonctionnalité qui permet à l'administrateur de valider l'inscription d'un for
 
 <details>
 <summary>
-<h3> 4) Connection des comptes </h3>
+<h3> 4) Connexion des comptes </h3>
 </summary>
 
 US : En tant qu'utilisateur(étudiant, formateur, administrateur) j'aimerais me connecter à mon compte.
 Fonctionnalité qui permet à un utilisateur inscrit d'accéder à une page et d'entrer son pseudo et son mot de passe afin d'avoir accès à la page bibliothèque.
 
-### critère d'acceptation
+### Critères d'acceptation
 
 - [ ] L'utilisateur accède à la page en cliquant sur l'onglet "connexion".
 - [ ] L'utilisateur entre son pseudo et son mot de passe et clique sur "submit".
