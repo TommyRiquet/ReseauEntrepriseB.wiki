@@ -77,6 +77,30 @@ InternalHosts
 -	Il faut editer le fichier qiu contient les hôtes du réseau qui sont des hôtes trusted <br>
 ```nano /etc/opendkim/TrustedHosts```
 -	Ajouter la ligne ```*brainwash-corp.org``` pour autoriser toues les adresses email contenue dans ce domaine.
+-	Il faut générer les clés publiques et privées. Créer un dossier pour le domaine dans le dossier des clés : <br>
+```mkdir /etc/opendkim/keys/l1-3.ephec-ti.be```
+-	Pour créer les clés, on peut utiliser l'outil opendkim-genkey. <br>
+```opendkim-genkey -b 1024 -d l1-3.ephec-ti.be -D /etc/opendkim/keys/l1-3.ephec-ti.be -s default -v```
+-	Pour que opendkim doit être le propriétaire des clés pour les utiliser. <br>
+```chown opendkim:opendkim /etc/opendkim/keys -R ```
+-	Mettre la clé publique dans la configuration de notre DNS. <br>
+```cat /etc/opendkim/keys/`brainwash-corp.org/default.txt```
+-	Il faut ensuite ocnnecter postfix à OpenDKIM. Il faut aller dans le fichier <br>
+```nano /etc/postfix/main.cf```
+-	Il faut ensuite ajouter ces lignes à la fin du fichier pour que postfix fasse appel à OpenDKIM quand il en aura besoin: <br>
+```
+smtpd_milters = inet:127.0.0.1:8891
+non_smtpd_milters = $smtpd_milters milter_default_action = accept
+```
+-	Finalement, redémarrer OpenDKIM <br>
+```redémarrez OpenDKIM```
+-	Ainsi que postfix <br>
+```service postfix restart```
+
+
+
+
+
 
 
 
