@@ -79,8 +79,3 @@ Configuration des paramètres de mise en fille d’attente
 ![image](https://user-images.githubusercontent.com/74521922/218053951-72d9589d-5def-4425-9faa-81e569a02a6f.png)
 
 
-
-
-# Reverse Proxy
-
-# SNMP
