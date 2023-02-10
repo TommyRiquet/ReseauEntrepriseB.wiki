@@ -63,7 +63,9 @@ Il sert à :
 Nous n’avons pas configuré le relais smtp par manque de temps. C’était un des éléments que nous comptions configurer en dernier mais nous avons été pris au dépourvu. Voici les étapes que nous aurions suivies en utilisant postfix :
 
 Configuration du relais smtp 
-![image](https://user-images.githubusercontent.com/74521922/218052464-98d26f1f-9c31-4423-976c-eee7ae9eb809.png)
+
+![image](https://user-images.githubusercontent.com/74521922/218054780-6d1dd26e-5414-456c-afc0-94ade99f885c.png)
+
 
 ![image](https://user-images.githubusercontent.com/74521922/218052538-0cc247e1-9281-4512-bb6b-63818fae119d.png)
 
