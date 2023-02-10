@@ -9,7 +9,7 @@ C’est une base de données relationnelle orientée objet, open source. Il est 
 
 ### diagramme de classe 
 
-(schéma ici)
+![image](https://user-images.githubusercontent.com/73338107/218062398-21719e21-5e29-459a-996c-cd3ebfc6f603.png)
 
 - un user est soit admin, soit étudiant ou soit formateur. 
 - une formation est liée à un utilisateur (statut formateur ou admin) et 1 formation possède forcément un créateur mais un créateur peux avoir créer aucune ou plusieurs formations.
