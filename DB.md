@@ -11,7 +11,9 @@ C’est une base de données relationnelle orientée objet, open source. Il est 
 
 ![image](https://user-images.githubusercontent.com/73338107/218062398-21719e21-5e29-459a-996c-cd3ebfc6f603.png)
 
-- un user est soit admin, soit étudiant ou soit formateur. 
+- un user possède un ID unique Primary Key, un NAME unique, un MAIL, un PASSWORD et un STATUT qui varie entre admin, étudiant et formateur valider ou en attente.
+- la formation possède un ID unique Primary Key, un NAME unique Foreign Key vers le NAME de user, un TITRE, et un TEXTE.
+- la session possède ID unique Primary Key, et une SESSION. 
 - une formation est liée à un utilisateur (statut formateur ou admin) et 1 formation possède forcément un créateur mais un créateur peux avoir créer aucune ou plusieurs formations.
 - session permet de maintenir une connexion au compte sur le serveur web. La session est obligatoirement reliée à un utilisateur unique et un utilisateur ne possède pas forcément de connexion.
 
