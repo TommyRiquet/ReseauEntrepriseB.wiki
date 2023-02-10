@@ -8,7 +8,7 @@ Pour notre réseau d'entreprise, nous devions mettre en place différents besoin
 
 # Sécurisation du service Mail
 
-Nous avons pas sécurisé le mail étant donné que nous avons pas mit le service en place. Voici ce que nous aurions mit en place comme contre-mesure.
+Nous avons pas sécurisé le mail étant donné que nous n'avons pas mit le service en place. Voici ce que nous aurions mit en place comme contre-mesure.
 
 ## Les risques 
 
@@ -23,7 +23,7 @@ Il existe plusieurs attaque possible qui peuvent arriver contre les serveurs mai
 ## Quelques moyen de contrer les risques :
 -	Pour limiter les SPAM on peut utiliser un logiciel qui utilise les protocoles DKIM, DMARC ou SPF.
 -	Utiliser fail2ban pour vérifier qu'aucune attaque DDOS n'est arrivée.
--	Le DDOS peut etre contrer par le firewall.
+-	Le DDOS peut être contré par le firewall.
 -	Pour qu'aucune personne mal intentionnée ne puisse lire les échanges il est possible de les crypter avec du cryptage TLS.
 -	Il existe SpamAssassin est un excellent logiciel pour éliminer le SPAM de manière drastique.
 
@@ -35,7 +35,7 @@ Voici comment nous aurions fait pour contrer les mesures.
 -	Il faut d'abord installer et configurer SpamAssassin grâce à cette commande.<br>
 ```apt-get install spamassassin libmail-spf-query-perl```
 -	Il y a deux fichier à configurer <br>
-1. Le premer se trouve dans **/etc/spamassassin/local.cf**. Voici la configuration <br>
+1. Le premier se trouve dans **/etc/spamassassin/local.cf**. Voici la configuration <br>
 ```
 # SpamAssassin Configuration
 rewrite_header Subject  *****SPAM*****
@@ -46,14 +46,14 @@ skip_rbl_checks         0
 report_safe             0
 ```
 2. Le deuxième se trouve dans **/etc/default/spamassassin**. <br>
-Il faut changer le ```ENABLE=0``` en ```ENABLE=1``` pour activier SpamAssassin.
+Il faut changer le ```ENABLE=0``` en ```ENABLE=1``` pour activer SpamAssassin.
 
-3. Il faut ensuite redémarrer SpamAssassin gràce à <br>
+3. Il faut ensuite redémarrer SpamAssassin grâce à <br>
 ```/etc/init.d/spamassassin restart```
 
 ## OpenDKIM
 
--	Il faut installer OpenDKIM gràce à <br>
+-	Il faut installer OpenDKIM grâce à <br>
 ```apt install opendkim```
 -	Pour le configurer il faut aller dans le fichier de configuration <br>
 ```nano /etc/opendkim.conf```
@@ -69,12 +69,12 @@ InternalHosts
 
 ```
 -	Ajouter à la fin du fichier, la ligne ```Domain brainwash-corp.org``` et ```RequireSafeKeys False```
--	Configuer le fichier avec la table des signatures <br>
+-	Configurer le fichier avec la table des signatures <br>
 ```nano /etc/opendkim/SigningTable```
--	Il faut indiquer à OpenDKIM qu'il doit signer les reqûêtes de notre domaine <br>
+-	Il faut indiquer à OpenDKIM qu'il doit signer les requêtes de notre domaine <br>
 ```*@brainwash-corp.org default._domainkey.brainwash-corp.org```
 -	Sauvegarder le fichier
--	Il faut editer le fichier qiu contient les hôtes du réseau qui sont des hôtes trusted <br>
+-	Il faut éditer le fichier qui contient les hôtes du réseau qui sont des hôtes trusted <br>
 ```nano /etc/opendkim/TrustedHosts```
 -	Ajouter la ligne ```*brainwash-corp.org``` pour autoriser toues les adresses email contenue dans ce domaine.
 -	Il faut générer les clés publiques et privées. Créer un dossier pour le domaine dans le dossier des clés : <br>
@@ -85,7 +85,7 @@ InternalHosts
 ```chown opendkim:opendkim /etc/opendkim/keys -R ```
 -	Mettre la clé publique dans la configuration de notre DNS. <br>
 ```cat /etc/opendkim/keys/`brainwash-corp.org/default.txt```
--	Il faut ensuite ocnnecter postfix à OpenDKIM. Il faut aller dans le fichier <br>
+-	Il faut ensuite connecter postfix à OpenDKIM. Il faut aller dans le fichier <br>
 ```nano /etc/postfix/main.cf```
 -	Il faut ensuite ajouter ces lignes à la fin du fichier pour que postfix fasse appel à OpenDKIM quand il en aura besoin: <br>
 ```
