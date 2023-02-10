@@ -26,16 +26,16 @@ Mise en place d’un captcha Google lors de l’inscription d’un utilisateur p
 
 ## Rate Limiter (not done)
 
-Afin de se protéger des attaques DOS, on a mis en place une limite de requête pour chaque utilisateur. Ainsi un utilisateur ne pourra faire que X requêtes toutes les X minutes. Il n’y a pas de whitelist.
+Afin de se protéger des attaques DOS, on a mis en place une limite de requêtes pour chaque utilisateur. Ainsi un utilisateur ne pourra faire que X requêtes toutes les X minutes. Il n’y a pas de whitelist.
 
 ## Injection SQL (not done)
 
 Pour lutter contre les injections, on a mis 2 choses en place. On utilise Express-Validator (_formulaire_) et des RegEx en back pour vérifier qu’il n’y a pas de caractères dangereux comme « \ ». S’il y a un problème, la requête est rejetée.
 
-Express validator est présent mais ne fonctionne pas, nous ne savons pas pourquoi
+Express validator est présent mais ne fonctionne pas, nous n'avons pas eu le temps de vérifier d'où venait le problème.
 ![image](https://user-images.githubusercontent.com/74521922/218059579-d772b666-1b3d-4f0b-8a29-d90fe115fea2.png)
 
 
 ## CORS (not done)
 
-Le Cors a été configurer pour n’autoriser que les requêtes provenant de notre application, empêchant des sites tiers d’exploiter notre API. On restreint également les méthodes utilisables, seul le « GET, POST et DELETE » sont autorisés. On active l’option « Access-Control-Allow-Credentials » du header pour permettre la transmission de nos cookies de sessions.
+Le Cors a été configuré pour n’autoriser que les requêtes provenant de notre application, empêchant des sites tiers d’exploiter notre API. On restreint également les méthodes utilisables, seul le « GET, POST et DELETE » sont autorisés. On active l’option « Access-Control-Allow-Credentials » du header pour permettre la transmission de nos cookies de sessions.
