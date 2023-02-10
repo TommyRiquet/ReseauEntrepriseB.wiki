@@ -51,6 +51,33 @@ m.quadu@students.ephec.be
 
 
 # Relais SMTP
+Le relais SMTP (Simple Mail Transfer Protocol) est un serveur qui permet de transmettre des e-mails à d'autres serveurs. Il s'agit d'un élément clé dans l'infrastructure de messagerie d'une entreprise.
+Il sert à :
+-	Garantir la livraison des e-mails à leur destinataire en transmettant les messages de manière fiable et efficace.
+-	Protéger le réseau interne d'une entreprise contre les attaques telles que les spams et les violations de confidentialité en appliquant des filtres de sécurité et des règles anti-spam.
+-	Authentifier les utilisateurs et les autorisations d'envoyer des mails en utilisant des protocoles tels que l'authentification SMTP. Cela aide à garantir que seuls les utilisateurs autorisés peuvent envoyer des mails à partir du réseau interne, ce qui renforce la sécurité du système.
+-	Effectuer des tâches de messagerie avancées, telles que la mise en file d'attente des mails pour une livraison ultérieure ou la redirection des mails vers d'autres serveurs en cas de besoin.
+
+### Configuration
+
+Nous n’avons pas configuré le relais smtp par manque de temps. C’était un des éléments que nous comptions configurer en dernier mais nous avons été pris au dépourvu. Voici les étapes que nous aurions suivies en utilisant postfix :
+
+Configuration du relais smtp 
+![image](https://user-images.githubusercontent.com/74521922/218052464-98d26f1f-9c31-4423-976c-eee7ae9eb809.png)
+
+![image](https://user-images.githubusercontent.com/74521922/218052538-0cc247e1-9281-4512-bb6b-63818fae119d.png)
+
+Configuration de l’authentification pour les utilisateurs
+![image](https://user-images.githubusercontent.com/74521922/218052785-698d1d98-e683-477b-bf61-e73824692198.png)
+
+![image](https://user-images.githubusercontent.com/74521922/218052840-83b819e7-c6e1-4211-a14f-85cef95eca5d.png)
+
+Configuration des paramètres de mise en fille d’attente
+![image](https://user-images.githubusercontent.com/74521922/218052950-84658524-dc01-4b5d-99ea-90397576e352.png)
+![image](https://user-images.githubusercontent.com/74521922/218053951-72d9589d-5def-4425-9faa-81e569a02a6f.png)
+
+
+
 
 # Reverse Proxy
 
