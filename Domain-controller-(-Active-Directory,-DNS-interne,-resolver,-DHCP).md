@@ -265,3 +265,9 @@ Terminez ensuite la configuration. Vous pourrez voir dans la liste des taches d�
 Pour cela, on va dans la config du DNS (Manage->DNS). On fait un clic droit sur le nom du domaine et on ajout un hôte.
 ![image](https://user-images.githubusercontent.com/93135833/218052190-a0d76649-d393-4bd5-a7eb-3af605e597d4.png)   
 ![image](https://user-images.githubusercontent.com/93135833/218052234-fcfa9fe9-56f1-4a6b-99a3-2ef5fb624b94.png)  
+
+# Relai SMTP
+Ceci est assez simple une fois que le serveur mail fonctionne et est opérationnel.
+Vu le manque de temps pour rédiger le rapport, je mets le lien vers ce merveilleux tuto qui le montre très bien:  
+https://rdr-it.com/installation-configuration-serveur-smtp-windows-server/   
+Il faut juste aller dans le DC, installer les services Accès à distance et Serveur SMTP. Puis on fait Next, Next, Next. Ensuite, on trouve **Gestionnaire des services Internet (IIS) 6.0**. On indique plusieurs infos (le nombre max de caractères,... . Finalement, on doit indiquer le nom du serveur mail (son FQDN). Voilà, cela devrait fonctionner.
